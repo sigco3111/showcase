@@ -277,10 +277,11 @@
       <input id="q" type="search" placeholder="이름, 설명, 카테고리로 검색..." autocomplete="off" aria-label="저장소 검색">
     </div>
     <div class="filters">
-      <div class="kind-filter" id="kindFilter" role="group" aria-label="원작/포크 필터">
+      <div class="kind-filter" id="kindFilter" role="group" aria-label="대표 원작/포크·한글화/실험 필터">
         <button type="button" data-kind="all" class="on">전체</button>
-        <button type="button" data-kind="original">원작</button>
-        <button type="button" data-kind="fork">포크·한글화</button>
+        <button type="button" data-kind="f-orig">대표 원작</button>
+        <button type="button" data-kind="f-fork">포크·한글화</button>
+        <button type="button" data-kind="exp">실험</button>
       </div>
       <div class="chips" id="chips" role="group" aria-label="카테고리 필터"></div>
       <div class="sort-box">
@@ -387,7 +388,9 @@ chipsEl.innerHTML = ['전체', ...catOrder]
   .map(c => `<button type="button" class="chip${c === '전체' ? ' on' : ''}" data-cat="${esc(c)}">${esc(c)}</button>`).join('');
 
 function matches(r) {
-  if (state.kind !== 'all' && r.type !== state.kind) return false;
+  if (state.kind === 'f-orig' && !(r.featured && r.type === 'original')) return false;
+  if (state.kind === 'f-fork' && !(r.featured && r.type === 'fork')) return false;
+  if (state.kind === 'exp' && r.featured) return false;
   if (state.cat !== '전체' && r.category !== state.cat) return false;
   if (state.q) {
     const hay = (r.name + ' ' + (r.desc || '') + ' ' + (r.category || '')).toLowerCase();
