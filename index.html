@@ -389,7 +389,7 @@ chipsEl.innerHTML = ['전체', ...catOrder]
 
 function matches(r) {
   if (state.kind === 'f-orig' && !(r.featured && r.type === 'original')) return false;
-  if (state.kind === 'f-fork' && !(r.featured && r.type === 'fork')) return false;
+  if (state.kind === 'f-fork' && r.type !== 'fork') return false;
   if (state.kind === 'exp' && r.featured) return false;
   if (state.cat !== '전체' && r.category !== state.cat) return false;
   if (state.q) {
