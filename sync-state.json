@@ -1,5 +1,5 @@
 {
- "synced_at": "2026-12-01T04:15:00+09:00",
+ "synced_at": "2026-12-02T04:15:00+09:00",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
   "41676f2e-9097-8048-a3d4-e8c6a08d780a": {
@@ -5432,7 +5432,55 @@
    "date": "2026-11-30",
    "screenshot": "https://github.com/sigco3111/krai/raw/HEAD/docs/screenshot-ko-game.png",
    "score": 9
+  },
+  "42876f2e-9097-814b-92b7-d5cdef0fad3f": {
+   "repo": "one-prompt-worlds-ko",
+   "name": "ONE PROMPT WORLDS 한글판",
+   "featured": true,
+   "live": "https://sigco3111.github.io/one-prompt-worlds-ko/",
+   "type": "fork",
+   "desc": "프롬프트 하나로 만든 브라우저 게임 23작 갤러리 한글판 (원본 shioa2006-game/ONE_PROMPT_WORLDS, 라이선스 없음)",
+   "category": "2D게임",
+   "date": "2026-11-30",
+   "screenshot": "https://github.com/sigco3111/one-prompt-worlds-ko/raw/HEAD/assets/thumbs/pon-forest-640.webp",
+   "score": 8
+  },
+  "42976f2e-9097-8101-a6a2-f4619c0410aa": {
+   "repo": "greed-stairs",
+   "name": "탐욕의 계단",
+   "featured": true,
+   "live": "https://sigco3111.github.io/greed-stairs/",
+   "type": "original",
+   "desc": "계단을 내려가며 자동 공격으로 몬스터를 쓰러뜨리는 뱀파이어 서바이버류 웹 게임.",
+   "category": "2D게임",
+   "date": "2026-12-01",
+   "screenshot": "https://github.com/sigco3111/greed-stairs/raw/HEAD/docs/01-village.png",
+   "score": 7.5
+  },
+  "42976f2e-9097-8165-ae02-fa714acdb7ae": {
+   "repo": "wild-fields-1648-ko",
+   "name": "와일드 필즈 1648 (Wild Fields 1648)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/wild-fields-1648-ko/",
+   "type": "fork",
+   "desc": "Wild Fields 1648 한글판 - 1648년 우크라이나 초원을 배경으로 한 브라우저 RTS 게임 한글화 (원본: 0xInsiderhq/wild-fields-1648, MIT)",
+   "category": "3D",
+   "date": "2026-12-01",
+   "screenshot": "https://github.com/sigco3111/wild-fields-1648-ko/raw/HEAD/screenshots/title.jpg",
+   "score": 9
+  },
+  "42976f2e-9097-81c8-a600-eb52ea518c8e": {
+   "repo": "blaze-bound",
+   "name": "블레이즈 바운드 (Blaze Bound)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/blaze-bound/",
+   "type": "original",
+   "desc": "픽셀 아트 횡스크롤 대전 액션. 직업 10종, 1:1 결투·팀전·대난투, 가드·패링 중심 전투, RPG 모드 대사 연출.",
+   "category": "2D게임",
+   "date": "2026-12-01",
+   "screenshot": "https://github.com/sigco3111/blaze-bound/raw/HEAD/screenshots/08-parry.jpg",
+   "score": 7
   }
  },
- "_gate_hash": "4a0e305878fd23c7eac2fed7b52a45057b12d47d746ad32082a5c3dfc34f529f"
+ "_gate_hash": "b7d83a5f7197f1d9cacae9e638791b4d810e3701776f62f914a4fec5e15154ef"
 }
