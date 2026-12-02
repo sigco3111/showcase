@@ -1,5 +1,5 @@
 {
- "synced_at": "2026-12-02T04:15:00+09:00",
+ "synced_at": "2026-12-03T04:15:00+09:00",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
   "41676f2e-9097-8048-a3d4-e8c6a08d780a": {
@@ -278,7 +278,7 @@
    "desc": "(로그라이크) 배낭 정리 로그라이크 - 인벤토리 배치·합성·영구 강화로 던전 자동 탐험",
    "category": "3D",
    "date": "2026-10-29",
-   "score": 9
+   "score": 8
   },
   "40876f2e-9097-8192-9117-c87e1d94dc9e": {
    "repo": "last-stand",
@@ -5459,7 +5459,7 @@
   },
   "42976f2e-9097-8165-ae02-fa714acdb7ae": {
    "repo": "wild-fields-1648-ko",
-   "name": "와일드 필즈 1648 (Wild Fields 1648)",
+   "name": "와일드 필즈 1648",
    "featured": true,
    "live": "https://sigco3111.github.io/wild-fields-1648-ko/",
    "type": "fork",
@@ -5479,8 +5479,80 @@
    "category": "2D게임",
    "date": "2026-12-01",
    "screenshot": "https://github.com/sigco3111/blaze-bound/raw/HEAD/screenshots/08-parry.jpg",
-   "score": 7
+   "score": 7.5
+  },
+  "42976f2e-9097-8106-a4d0-c46a9bdbf51c": {
+   "repo": "emberwatch",
+   "name": "엠버워치",
+   "featured": true,
+   "live": "https://sigco3111.github.io/emberwatch/",
+   "type": "original",
+   "desc": "3D 복셀 디오라마 타워 디펜스. 6스테이지, 타워 9종+메테오 스킬, AI 지휘관, 잔불 상점 영구 업그레이드 5종, 도전 모드, KO/EN 지원.",
+   "category": "3D",
+   "date": "2026-12-02",
+   "screenshot": "https://github.com/sigco3111/emberwatch/raw/HEAD/screenshots/emberwatch-stage1.png",
+   "score": 8.5
+  },
+  "42976f2e-9097-81ad-97eb-dfad15c82489": {
+   "repo": "od-lore",
+   "name": "오드 로어: 재기의 부대",
+   "featured": false,
+   "live": "https://sigco3111.github.io/od-lore/",
+   "type": "original",
+   "desc": "오드 로어: 리버스 오브 포춘 오마주 브라우저 SRPG.",
+   "category": "3D",
+   "date": "2026-12-02",
+   "screenshot": "https://github.com/sigco3111/od-lore/raw/HEAD/docs/cutin.png",
+   "score": 8
+  },
+  "42a76f2e-9097-812b-8f91-fd0c004c70b7": {
+   "repo": "yarn-planet-offline",
+   "name": "털실 행성 오프라인",
+   "featured": true,
+   "live": "https://sigco3111.github.io/yarn-planet-offline/",
+   "type": "fork",
+   "desc": "작은 행성을 걸으면 길이 실이 되는 Three.js 산책 게임에 서버 없이 GitHub Pages만으로 동작하는 오프라인 싱글 모드를 추가한 포크 (원본 makerjackie/yarn-planet, MIT)",
+   "category": "3D",
+   "date": "2026-12-02",
+   "screenshot": "https://github.com/sigco3111/yarn-planet-offline/raw/HEAD/docs/screenshots/ch1-title.png",
+   "score": 9
+  },
+  "42a76f2e-9097-815e-91f8-ee9d7ccd3a49": {
+   "repo": "jiuzhou-atlas-ko",
+   "name": "구주도감(九州圖鑑)",
+   "featured": false,
+   "live": "https://sigco3111.github.io/jiuzhou-atlas-ko/",
+   "type": "fork",
+   "desc": "중국 공개 통계 데이터를 한 장의 전략 게임 지도로 펼친 인터랙티브 아틀라스. 원작: ai798-Lab/jiuzhou-atlas (코드 MIT)",
+   "category": "시각화",
+   "date": "2026-12-02",
+   "screenshot": "https://github.com/sigco3111/jiuzhou-atlas-ko/raw/HEAD/docs/images/hero.jpg",
+   "score": 7.5
+  },
+  "42a76f2e-9097-819a-99a0-f797f623662c": {
+   "repo": "od-lore-diorama",
+   "name": "오드 로어: 디오라마",
+   "featured": true,
+   "live": "https://sigco3111.github.io/od-lore-diorama/",
+   "type": "original",
+   "desc": "오드 로어: 재기의 부대의 규칙과 콘텐츠를 그대로 두고 전투를 3D 복셀 디오라마로 다시 만든 턴제 택티컬 RPG. Cinderwatch(MIT) 렌더러 이식.",
+   "category": "3D",
+   "date": "2026-12-02",
+   "screenshot": "https://github.com/sigco3111/od-lore-diorama/raw/HEAD/docs/play-battle-grass.jpg",
+   "score": 8.5
+  },
+  "42a76f2e-9097-81d5-b95b-fc1a2e223c11": {
+   "repo": "shanhe-ko",
+   "name": "산하(山河)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/shanhe-ko/",
+   "type": "fork",
+   "desc": "산하 : 동아시아 실제 지형에서 펼쳐지는 브라우저 4X 전략 게임. 원작: nervouna/shanhe (MIT)",
+   "category": "2D게임",
+   "date": "2026-12-02",
+   "screenshot": "https://github.com/sigco3111/shanhe-ko/raw/HEAD/docs/screenshots/01-cover.png",
+   "score": 7.5
   }
  },
- "_gate_hash": "b7d83a5f7197f1d9cacae9e638791b4d810e3701776f62f914a4fec5e15154ef"
+ "_gate_hash": "63d500e2de4e9ade627923a49a9717973f967c45a3f1cee02ce22603e1d98ab4"
 }
