@@ -1,5 +1,5 @@
 {
- "synced_at": "2026-12-03T04:15:00+09:00",
+ "synced_at": "2026-12-04T04:15:00+09:00",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
   "41676f2e-9097-8048-a3d4-e8c6a08d780a": {
@@ -5552,7 +5552,55 @@
    "date": "2026-12-02",
    "screenshot": "https://github.com/sigco3111/shanhe-ko/raw/HEAD/docs/screenshots/01-cover.png",
    "score": 7.5
+  },
+  "42b76f2e-9097-8123-87b7-fb429a9931eb": {
+   "repo": "lintlands-ko",
+   "name": "린트랜드",
+   "featured": true,
+   "live": "https://lintlands-ko.vercel.app/",
+   "type": "fork",
+   "desc": "GitHub 저장소를 넣으면 버그는 몬스터, 파일은 던전이 되는 픽셀 던전 크롤러 린트랜드 한글화 (원본 agongster/project3)",
+   "category": "2D게임",
+   "date": "2026-12-03",
+   "screenshot": "https://github.com/sigco3111/lintlands-ko/raw/HEAD/docs/screenshots/01-home.png",
+   "score": 8.5
+  },
+  "42b76f2e-9097-81cf-8b24-d107f6144e55": {
+   "repo": "wws2-world-war",
+   "name": "월드 워 시뮬레이터 2",
+   "featured": true,
+   "live": "https://sigco3111.github.io/wws2-world-war/",
+   "type": "original",
+   "desc": "238개 지역 중 하나를 골라 외교·경제·군사로 세계를 이끄는 PC·모바일 세계 전쟁 시뮬레이션. 현대 2026·냉전·1차/2차대전 시나리오",
+   "category": "2D게임",
+   "date": "2026-12-03",
+   "screenshot": "https://github.com/sigco3111/wws2-world-war/raw/HEAD/docs/pc_setup.png",
+   "score": 7
+  },
+  "42a76f2e-9097-81a9-9062-d6e2e6f9eab0": {
+   "repo": "fate-shards",
+   "name": "운명의 파편",
+   "featured": true,
+   "live": "https://sigco3111.github.io/fate-shards/",
+   "type": "original",
+   "desc": "미스터리 오브 포춘 2에서 영감을 받은 팬 헌정 모바일 터치 실시간 자동전투 RPG.",
+   "category": "2D게임",
+   "date": "2026-12-03",
+   "screenshot": "https://github.com/sigco3111/fate-shards/raw/HEAD/docs/01-title.png",
+   "score": 8
+  },
+  "42a76f2e-9097-815a-9c44-c548b271ee1e": {
+   "repo": "abyssal-echo",
+   "name": "심연의 메아리: 잠수구 09",
+   "featured": true,
+   "live": "https://sigco3111.github.io/abyssal-echo/",
+   "type": "fork",
+   "desc": "황동 잠수구를 몰고 심해를 탐사하는 소나 잠행·플라스마 채굴·드라이독 개조 2D 게임 한글화 (원본 Lbwnb6969/abyssal-echo, 중국어)",
+   "category": "2D게임",
+   "date": "2026-12-03",
+   "screenshot": "https://github.com/sigco3111/abyssal-echo/raw/HEAD/docs/screenshots/01-title.jpg",
+   "score": 7.5
   }
  },
- "_gate_hash": "63d500e2de4e9ade627923a49a9717973f967c45a3f1cee02ce22603e1d98ab4"
+ "_gate_hash": "0847633a4747842a3d805f793d3ec623067647891fccb98ede190068a5d70b2b"
 }
