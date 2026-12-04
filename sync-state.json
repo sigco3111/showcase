@@ -1,5 +1,5 @@
 {
- "synced_at": "2026-12-04T04:15:00+09:00",
+ "synced_at": "2026-12-05T04:15:00+09:00",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
   "41676f2e-9097-8048-a3d4-e8c6a08d780a": {
@@ -5600,7 +5600,174 @@
    "date": "2026-12-03",
    "screenshot": "https://github.com/sigco3111/abyssal-echo/raw/HEAD/docs/screenshots/01-title.jpg",
    "score": 7.5
+  },
+  "42c76f2e-9097-8195-b36f-dcb4dc174b84": {
+   "repo": "guildmaster-agency",
+   "name": "길드마스터: 에이전시",
+   "featured": false,
+   "live": "https://sigco3111.github.io/guildmaster-agency/",
+   "type": "original",
+   "desc": "도트 용병 길드 경영 RPG: 의뢰를 고르고 용병을 편성해 출정시키는 끝없는 위임형 경영 게임. 시설과 길드 등급에 따라 길드 홀이 자라난다.",
+   "category": "2D게임",
+   "date": "2026-12-04",
+   "screenshot": "https://github.com/sigco3111/guildmaster-agency/raw/HEAD/docs/hall.png"
+  },
+  "42c76f2e-9097-8113-a495-ffb068c369b1": {
+   "repo": "aetheria-alchemist",
+   "name": "에테리아 연금술사",
+   "featured": true,
+   "live": "https://sigco3111.github.io/aetheria-alchemist/",
+   "type": "original",
+   "desc": "Crystal Outpost 오마주: 하늘섬에서 마나 수정을 캐고 팔아 다리를 놓고 비행선을 띄우는 3D 채굴·판매 게임",
+   "category": "3D",
+   "date": "2026-12-04",
+   "screenshot": "https://github.com/sigco3111/aetheria-alchemist/raw/HEAD/docs/screens/pc-2-play.jpg",
+   "score": 6.5
+  },
+  "42c76f2e-9097-81d1-a02a-c15050070d79": {
+   "repo": "43gg-ko",
+   "name": "43gg 대형 게임 (한국어판)",
+   "featured": false,
+   "live": "https://sigco3111.github.io/43gg-ko/",
+   "type": "fork",
+   "desc": "설치 없이 바로 하는 웹 게임 15종 로비 43gg 한글화 (원작 JerryLiu369/43gg, MIT)",
+   "category": "2D게임",
+   "date": "2026-12-04",
+   "screenshot": "https://github.com/sigco3111/43gg-ko/raw/HEAD/docs/images/ko-hub.png",
+   "score": 7.5
+  },
+  "42c76f2e-9097-81e8-8e54-e3d8ad127292": {
+   "repo": "pixmerc",
+   "name": "pixmerc",
+   "featured": true,
+   "live": "https://sigco3111.github.io/pixmerc/",
+   "type": "original",
+   "desc": "코드로만 그리는 도트 용병 생성기 + 타일/맵 생성기 + 게임 개발 도구 모음. 32x32 전신·24x24 초상 7표정·직업 13종·애니 37종, 16x16 타일 7종x테마 5종 필드/던전 맵, 효과음·BGM·한글 도트 폰트·조명/파티클까지 의존성 없는 JS (MIT, 갈무리9 글리프",
+   "category": "웹앱",
+   "date": "2026-12-04",
+   "screenshot": "https://raw.githubusercontent.com/sigco3111/pixmerc/main/docs/screens/index-main.png",
+   "score": 9
+  },
+  "42c76f2e-9097-811d-8d1f-e5be84f77223": {
+   "repo": "twin-rails",
+   "name": "트윈 레일즈",
+   "featured": true,
+   "live": "https://sigco3111.github.io/twin-rails/",
+   "type": "fork",
+   "desc": "90년대 스타일 아이소메트릭 테마파크 경영 게임 한글화. 시나리오 31개·놀이기구 60여 종·도움말까지 UI 전 문자열(2,455키) 한국어화 (원본 flatpanda/twin-rails, MIT)",
+   "category": "2D게임",
+   "date": "2026-12-04",
+   "screenshot": "https://github.com/sigco3111/twin-rails/raw/HEAD/docs/screenshots/main-title.png",
+   "score": 8
+  },
+  "42c76f2e-9097-814f-8285-ea3d6824df0b": {
+   "repo": "Windborne-Courier",
+   "name": "바람의 심부름꾼 (Windborne Courier)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/Windborne-Courier/",
+   "type": "fork",
+   "desc": "빗자루로 Petalwake 섬을 날며 소포를 배달하는 three.js 비행 게임 한글화 (원본 king001gg/Windborne-Courier 风之信使, MIT, 요청 시 즉시 내림)",
+   "category": "3D",
+   "date": "2026-12-04",
+   "screenshot": "https://github.com/sigco3111/Windborne-Courier/raw/HEAD/screenshots/meadow_wake.jpg",
+   "score": 10
+  },
+  "42c76f2e-9097-815c-964f-fcad4b6285dd": {
+   "repo": "neondelve",
+   "name": "네온델브 (NEONDELVE)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/neondelve/",
+   "type": "fork",
+   "desc": "빛나는 ASCII 문자로 그려지는 네온 횡스크롤 샌드박스. 4개 바이옴을 파고들며 광석을 캐고 장비를 제작해 밤의 크리처로부터 살아남는 게임 한글화 (원본 hatedeb19-sudo/neondelve, 라이선스 없음/모든 권리 보유, 요청 시 즉시 내림)",
+   "category": "2D게임",
+   "date": "2026-12-04",
+   "screenshot": "https://github.com/sigco3111/neondelve/raw/HEAD/shots/ko-1-title.png",
+   "score": 7.5
+  },
+  "42c76f2e-9097-81bf-873e-d75ba23b2411": {
+   "repo": "sapo-toss-for-the-toad",
+   "name": "¡SAPO! 두꺼비 던지기",
+   "featured": true,
+   "live": "https://sigco3111.github.io/sapo-toss-for-the-toad/",
+   "type": "fork",
+   "desc": "동전을 던져 두꺼비 입을 노리는 페루 전통놀이 풍 피직스 로그라이크 조준 게임. UI·대사·튜토리얼·3D 간판과 포스터를 번역하고 한글 폰트(블랙 한 산스, 노토 산스 KR)를 추가 (원본 iamjosels/sapo-toss-for-the-toad, 라이선스 없음/모든 권리 보유, 요청",
+   "category": "3D",
+   "date": "2026-12-04",
+   "screenshot": "https://github.com/sigco3111/sapo-toss-for-the-toad/raw/HEAD/docs/screenshots/titulo.png",
+   "score": 7.5
+  },
+  "42c76f2e-9097-8115-8921-e5d089360913": {
+   "repo": "haruko-waits",
+   "name": "하루코는 기다려",
+   "featured": true,
+   "live": "https://sigco3111.github.io/haruko-waits/",
+   "type": "fork",
+   "desc": "브라우저에서 즐기는 1인칭 3D 심리 애니메이션 어드벤처. 메뉴, 설정, 챕터, 아이템, 메모, 선택지, 자막, 방 안의 글자 약 1,100개 문장을 번역하고 한글 폰트(Gowun Dodum)와 언어 버튼(KO)을 추가. 음성은 원작(러시아어/영어) 그대로 (원본 deqwreew-oss",
+   "category": "3D",
+   "date": "2026-12-04",
+   "screenshot": "https://github.com/sigco3111/haruko-waits/raw/HEAD/docs/screenshots/ko-menu.jpg",
+   "score": 9
+  },
+  "42c76f2e-9097-81e6-bff2-ce45c7cd32ac": {
+   "repo": "kagit-kart",
+   "name": "종이책 카트",
+   "featured": true,
+   "live": "https://sigco3111.github.io/kagit-kart/?lang=ko",
+   "type": "fork",
+   "desc": "팝업북 속에서 달리는 종이 카트 레이싱. 에셋 파일 없이 모든 메시·종이 질감·소리가 코드로 생성됨. 메뉴, 설정, 조작 안내, HUD, 스토리, 연습 모드 약 340개 문자열을 번역하고 한글 폰트와 한글 컷아웃 폴백을 추가 (원본 BurakErdemci/kagit-kart, LICEN",
+   "category": "3D",
+   "date": "2026-12-04",
+   "screenshot": "https://github.com/sigco3111/kagit-kart/raw/HEAD/docs/shots-ko/ko-1.jpg",
+   "score": 8
+  },
+  "42c76f2e-9097-81f6-a173-c31370928ef2": {
+   "repo": "last-light-arcade",
+   "name": "라스트 라이트 아케이드",
+   "featured": true,
+   "live": "https://sigco3111.github.io/last-light-arcade/",
+   "type": "fork",
+   "desc": "브라우저에서 바로 즐기는 픽셀 아트 게임 4종(Jet Arm 비행, Knee Down 레이스, Dusk Rotor 건십, Dusk Depths 잠수함 사냥)의 한글판. 랜딩, 메뉴, 조작 안내, 결과 화면을 번역 (원본 LeeHongji/last-light-arcade, MIT)",
+   "category": "3D",
+   "date": "2026-12-04",
+   "screenshot": "https://github.com/sigco3111/last-light-arcade/raw/HEAD/docs/media/ko-landing.png",
+   "score": 8.5
+  },
+  "42c76f2e-9097-814e-9edd-e30e54124199": {
+   "repo": "spectra-ko",
+   "name": "스펙트라: 빛 물리 놀이터",
+   "featured": true,
+   "live": "https://sigco3111.github.io/spectra-ko/",
+   "type": "fork",
+   "desc": "(시각화) 브라우저에서 돌아가는 빛 물리 놀이터 Spectra의 한글판. 3D 스펙트럴 패스 트레이서와 2D 광학 테이블의 UI, 프리셋 27개, 둘러보기, 도전 과제 18개를 번역 (원본 Seawolf0/Spectra, 라이선스 없음/모든 권리 보유, 요청 시 즉시 내림)",
+   "category": "3D",
+   "date": "2026-12-04",
+   "screenshot": "https://github.com/sigco3111/spectra-ko/raw/HEAD/docs/3d.jpg",
+   "score": 9
+  },
+  "42c76f2e-9097-8182-8014-c4f050fbe12a": {
+   "repo": "garden-planet",
+   "name": "가든 플래닛",
+   "featured": true,
+   "live": "https://sigco3111.github.io/garden-planet/",
+   "type": "original",
+   "desc": "Mizzle 오마주: 메마른 작은 행성에 물을 뿌리고 식물을 심어 12개 지역의 생태계를 되살리는 로우폴리 3D 힐링 게임. 엔딩 후에도 꽃·반딧불이·오로라가 점차 늘어나는 힐링 모드.",
+   "category": "3D",
+   "date": "2026-12-03",
+   "screenshot": "https://github.com/sigco3111/garden-planet/raw/HEAD/screenshots/title.png",
+   "score": 5
+  },
+  "42c76f2e-9097-814a-b671-e17d93d62e1c": {
+   "repo": "od-defense",
+   "name": "컨퀘스트 오브 오드",
+   "featured": true,
+   "live": "https://sigco3111.github.io/od-defense/",
+   "type": "original",
+   "desc": "컨퀘스트 오브 오드: 41개 성을 점령해 대륙을 통일하는 전략 디펜스. 3D 복셀 자동 전투, 배틀 매크로",
+   "category": "3D",
+   "date": "2026-12-04",
+   "screenshot": "https://github.com/sigco3111/od-defense/raw/HEAD/docs/title.jpg",
+   "score": 8
   }
  },
- "_gate_hash": "0847633a4747842a3d805f793d3ec623067647891fccb98ede190068a5d70b2b"
+ "_gate_hash": "4029a3469445f59a34bd3e53dad6682e58906d3334970e7fa5573d0f77e0bafa"
 }
