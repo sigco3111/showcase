@@ -1,5 +1,5 @@
 {
- "synced_at": "2026-12-05T04:15:00+09:00",
+ "synced_at": "2026-12-06T04:15:00+09:00",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
   "41676f2e-9097-8048-a3d4-e8c6a08d780a": {
@@ -5769,5 +5769,5 @@
    "score": 8
   }
  },
- "_gate_hash": "4029a3469445f59a34bd3e53dad6682e58906d3334970e7fa5573d0f77e0bafa"
+ "_gate_hash": "c046c703c44de25e2284bd63e3d1be7e58ac0132d1d4917693cfce4be13d63d6"
 }
