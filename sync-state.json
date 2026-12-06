@@ -1,5 +1,5 @@
 {
- "synced_at": "2026-12-06T04:15:00+09:00",
+ "synced_at": "2026-12-07T04:15:00+09:00",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
   "41676f2e-9097-8048-a3d4-e8c6a08d780a": {
@@ -5767,7 +5767,90 @@
    "date": "2026-12-04",
    "screenshot": "https://github.com/sigco3111/od-defense/raw/HEAD/docs/title.jpg",
    "score": 8
+  },
+  "42e76f2e-9097-81cb-93ae-e89acd732663": {
+   "repo": "deepdive-pinball",
+   "name": "딥다이브 핀볼",
+   "featured": true,
+   "live": "https://sigco3111.github.io/deepdive-pinball/",
+   "type": "original",
+   "desc": "빛이 닿지 않는 바다 밑으로 구슬을 쏘아 내려가는 3D 핀볼.",
+   "category": "3D",
+   "date": "2026-12-06",
+   "screenshot": "https://github.com/sigco3111/deepdive-pinball/raw/HEAD/docs/screenshots/01-title-odyssey.jpg",
+   "score": 7
+  },
+  "42e76f2e-9097-814e-9357-c79482f8f808": {
+   "repo": "the-grove",
+   "name": "더 그로브 (AI 게임·실험 모음)",
+   "featured": false,
+   "live": "https://sigco3111.github.io/the-grove/",
+   "type": "fork",
+   "desc": "AI로 만든 게임·도구·실험 모음(수백 개 독립 HTML 페이지). 허브와 모든 섹션의 화면 문구·이야기를 한글화, README에 라이브 스크린샷 포함. 캔버스 글꼴 문구·코드 식별자·일부 이름 목록은 영어 유지 (원본 ealdent/the-grove, LICENSE 없음·재사용 금지",
+   "category": "2D게임",
+   "date": "2026-12-06",
+   "screenshot": "https://github.com/sigco3111/the-grove/raw/HEAD/docs/screenshots/hub.jpg"
+  },
+  "42e76f2e-9097-814b-b784-c01c8f287af1": {
+   "repo": "brainless",
+   "name": "BRAINLESS (한글화)",
+   "featured": false,
+   "live": "https://sigco3111.github.io/brainless/",
+   "type": "fork",
+   "desc": "점균(Physarum) 실험실 웹 게임. 실제 논문 실험 9개(미로·도쿄 철도망·고속도로·기억·식단·습관화·예측·속도-정확도)를 재현하고 지도 실험실·블롭·샌드박스 제공. WebGPU 전용. 메뉴·HUD·도구 설명·레벨 안내·논문 요약·결과 플레이트 문구 약 800개 조각과 README",
+   "category": "3D",
+   "date": "2026-12-06",
+   "screenshot": "https://github.com/sigco3111/brainless/raw/HEAD/docs/media/hero.gif",
+   "score": 7
+  },
+  "42e76f2e-9097-81ef-b86d-e0464b874ea7": {
+   "repo": "GUILDWARD",
+   "name": "GUILDWARD (한글화)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/GUILDWARD/",
+   "type": "fork",
+   "desc": "일본어 원작 쿼터뷰 퍼즐 전술 RPG. 동료 두 명을 골라 지형과 힘(밀기·얼리기·폭파·갈고리 밧줄)을 조합해 의뢰 14개를 해결. 게임 본체 화면 문구 약 2,000개 조각(대사·의뢰·아이템·도움말·전투 자막)과 README를 한국어화, 한글 글꼴 적용 (원본 shioa2006-gam",
+   "category": "2D게임",
+   "date": "2026-12-06",
+   "screenshot": "https://github.com/sigco3111/GUILDWARD/raw/HEAD/screenshots/title.png",
+   "score": 8.5
+  },
+  "42e76f2e-9097-817f-a0cb-ff627adebd3e": {
+   "repo": "an-infinite-world-exploration-and-fighting-game-glm-5.4",
+   "name": "무한 세계 탐험·전투 게임 (한글화)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/an-infinite-world-exploration-and-fighting-game-glm-5.4/",
+   "type": "fork",
+   "desc": "중국어 원작 무한 세계 탐험·전투 웹게임(단일 HTML). 게임 화면 문구 약 790개 구절(HUD·메뉴·전투·아이템·이벤트)과 README를 한국어화 (원본 Nurburgring-Zhang/an-infinite-world-exploration-and-fighting-game-glm-5",
+   "category": "2D게임",
+   "date": "2026-12-06",
+   "screenshot": "https://github.com/sigco3111/an-infinite-world-exploration-and-fighting-game-glm-5.4/raw/HEAD/docs/screenshots/ko-play.png",
+   "score": 8.5
+  },
+  "42e76f2e-9097-810e-b42b-dad66e3d7c38": {
+   "repo": "ai-demo",
+   "name": "AI 데모 컬렉션",
+   "featured": true,
+   "live": "https://sigco3111.github.io/ai-demo/",
+   "type": "fork",
+   "desc": "AI Demo Collection 3D 인터랙티브 체험 모음 (fanhuayishiy/ai-demo)",
+   "category": "3D",
+   "date": "2026-12-06",
+   "screenshot": "https://github.com/sigco3111/ai-demo/raw/HEAD/docs/screenshots/gallery.jpg",
+   "score": 8
+  },
+  "42e76f2e-9097-815d-98d0-e3dbfa0e15e1": {
+   "repo": "chrometide",
+   "name": "크롬타이드",
+   "featured": true,
+   "live": "https://sigco3111.github.io/chrometide/",
+   "type": "fork",
+   "desc": "크롬 구체, 안개 낀 하늘, 끝없는 바다로 초현실적인 레이트레이싱 세계를 만드는 브라우저 도구. 앨범 커버·전단·루프·뮤직비디오용. UI 문자열 약 540개를 한국어로 옮기고 Noto Sans KR 폰트를 번들, html lang=ko 설정 (원본 denonmaryland/chromet",
+   "category": "3D",
+   "date": "2026-12-06",
+   "screenshot": "https://github.com/sigco3111/chrometide/raw/HEAD/docs/images/ko-app.png",
+   "score": 7.5
   }
  },
- "_gate_hash": "c046c703c44de25e2284bd63e3d1be7e58ac0132d1d4917693cfce4be13d63d6"
+ "_gate_hash": "969544ac194b38b55a8f9d7d2fa2f387124eec142e048a8d2c377ce0350c8788"
 }
