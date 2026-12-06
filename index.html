@@ -4,7 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>대표 저장소 · sigco3111</title>
-<meta name="description" content="sigco3111의 대표 저장소와 공개 프로젝트 모음">
+<meta name="description" content="sigco3111이 만든 웹 게임, 3D 시각화, AI 도구 등 대표 프로젝트와 공개 저장소 수백 개를 한 페이지에서 보고 검색할 수 있는 쇼케이스입니다.">
+  <link rel="canonical" href="https://sigco3111.github.io/showcase/">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="sigco3111 대표 저장소">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="대표 저장소 · sigco3111">
+  <meta property="og:description" content="sigco3111이 만든 웹 게임, 3D 시각화, AI 도구 등 대표 프로젝트와 공개 저장소 수백 개를 한 페이지에서 보고 검색할 수 있는 쇼케이스입니다.">
+  <meta property="og:url" content="https://sigco3111.github.io/showcase/">
+  <meta property="og:image" content="https://sigco3111.github.io/showcase/docs/1-screenshot-desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="대표 저장소 · sigco3111">
+  <meta name="twitter:description" content="sigco3111이 만든 웹 게임, 3D 시각화, AI 도구 등 대표 프로젝트와 공개 저장소 수백 개를 한 페이지에서 보고 검색할 수 있는 쇼케이스입니다.">
+  <meta name="twitter:image" content="https://sigco3111.github.io/showcase/docs/1-screenshot-desktop.png">
 <style>
   :root {
     --ink: #232a35;
@@ -68,6 +81,8 @@
   .section-label.orig { color: var(--orig); border-color: var(--orig); }
   .section-label.fork { color: var(--fork); border-color: var(--fork); }
   .section-label.exp { color: var(--ink-2); border-color: var(--hairline); }
+  .section-label.feat { color: var(--night); border-color: var(--night); }
+  .section-label.feat .dot { background: var(--night); box-shadow: 3px 3px 0 rgba(29,37,71,.30); }
   .section-label .dot { width: 13px; height: 13px; border-radius: 2px; }
   .section-label.orig .dot { background: var(--orig); box-shadow: 3px 3px 0 rgba(30,158,95,.35); }
   .section-label.fork .dot { background: var(--fork); box-shadow: 3px 3px 0 rgba(109,91,208,.35); }
@@ -97,6 +112,13 @@
     border-bottom: 3px solid var(--orig);
   }
   .card.fork .thumb { background: var(--fork-bg); border-bottom-color: var(--fork); }
+  .card .thumb-kind {
+    position: absolute; top: 10px; left: 10px; z-index: 2;
+    font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 4px;
+    color: #fff; box-shadow: 2px 2px 0 rgba(17,22,45,.35);
+  }
+  .card.orig .thumb-kind { background: var(--orig); }
+  .card.fork .thumb-kind { background: var(--fork); }
   .card .thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
   .card .body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
   .card .name { font-weight: 700; font-size: 16px; word-break: break-all; }
@@ -329,9 +351,10 @@ function starHtml(s) {
 }
 
 function card(r) {
+  const cornerBadge = `<span class="thumb-kind">${r.type === 'original' ? '대표 원작' : '포크·한글화'}</span>`;
   const thumb = r.screenshot
-    ? `<div class="thumb"><img src="${esc(r.screenshot)}" alt="${esc(r.name)} 스크린샷" loading="lazy"></div>`
-    : `<div class="thumb">프로젝트 표지 · 실행 화면 없음</div>`;
+    ? `<div class="thumb">${cornerBadge}<img src="${esc(r.screenshot)}" alt="${esc(r.name)} 스크린샷" loading="lazy"></div>`
+    : `<div class="thumb">${cornerBadge}프로젝트 표지 · 실행 화면 없음</div>`;
   const demo = r.live ? `<a class="demo" href="${esc(r.live)}" target="_blank" rel="noopener">라이브 데모</a>` : '';
   return `<article class="card ${r.type === 'original' ? 'orig' : 'fork'}">
     ${thumb}
@@ -411,8 +434,13 @@ function render() {
   const filtering = isFiltering();
 
   let out = '';
-  if (originals.length || !filtering) out += featuredSection('orig', '대표 원작', originals);
-  if (forks.length || !filtering) out += featuredSection('fork', '대표 포크', forks);
+  if (state.kind === 'all') {
+    const featured = [...originals, ...forks].sort(cmp);
+    if (featured.length || !filtering) out += featuredSection('feat', '대표 프로젝트', featured);
+  } else {
+    if (originals.length || !filtering) out += featuredSection('orig', '대표 원작', originals);
+    if (forks.length || !filtering) out += featuredSection('fork', '대표 포크', forks);
+  }
   if (experiments.length) {
     out += `<h2 class="section-label exp"><span class="dot"></span>실험<span class="count">${experiments.length}개</span></h2>
      <p class="section-desc">대표로 선정하지 않은 나머지 공개 프로젝트입니다.</p>
@@ -649,4 +677,4 @@ render();
 })();
 </script>
 </body>
-</html>
+  </html>
