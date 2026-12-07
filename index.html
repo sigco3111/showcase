@@ -301,8 +301,9 @@
       <input id="q" type="search" placeholder="이름, 설명, 카테고리로 검색..." autocomplete="off" aria-label="저장소 검색">
     </div>
     <div class="filters">
-      <div class="kind-filter" id="kindFilter" role="group" aria-label="대표 원작/포크·한글화/실험/모델 벤치마크 필터">
-        <button type="button" data-kind="f-orig" class="on">대표 원작</button>
+      <div class="kind-filter" id="kindFilter" role="group" aria-label="전체/대표 원작/포크·한글화/실험/모델 벤치마크 필터">
+        <button type="button" data-kind="all" class="on">전체</button>
+        <button type="button" data-kind="f-orig">대표 원작</button>
         <button type="button" data-kind="f-fork">포크·한글화</button>
         <button type="button" data-kind="exp">실험</button>
         <button type="button" data-kind="bench">모델 벤치마크</button>
@@ -405,7 +406,7 @@ function cmp(a, b) {
   return collator.compare(a.name, b.name);
 }
 
-const state = { q: '', kind: 'f-orig', cat: '전체', sort: 'date' };
+const state = { q: '', kind: 'all', cat: '전체', sort: 'date' };
 
 const catOrder = [...new Set(REPOS.map(r => r.category).filter(Boolean))];
 const chipsEl = document.getElementById('chips');
@@ -426,7 +427,7 @@ function matches(r) {
 }
 
 function isFiltering() {
-  return state.q !== '' || state.cat !== '전체';
+  return state.q !== '' || state.kind !== 'all' || state.cat !== '전체';
 }
 
 function render() {
@@ -470,9 +471,9 @@ function render() {
 }
 
 function resetAll() {
-  state.q = ''; state.kind = 'f-orig'; state.cat = '전체';
+  state.q = ''; state.kind = 'all'; state.cat = '전체';
   document.getElementById('q').value = '';
-  document.querySelectorAll('#kindFilter button').forEach(b => b.classList.toggle('on', b.dataset.kind === 'f-orig'));
+  document.querySelectorAll('#kindFilter button').forEach(b => b.classList.toggle('on', b.dataset.kind === 'all'));
   document.querySelectorAll('.chip').forEach(c => c.classList.toggle('on', c.dataset.cat === '전체'));
   render();
 }
