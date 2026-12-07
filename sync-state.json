@@ -1,5 +1,5 @@
 {
- "synced_at": "2026-12-07T16:45:00+09:00",
+ "synced_at": "2026-12-07T16:55:00+09:00",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
   "41676f2e-9097-8048-a3d4-e8c6a08d780a": {
@@ -5863,7 +5863,28 @@
    "category": "3D",
    "date": "2026-12-07",
    "score": 6.5
+  },
+  "42f76f2e-9097-81ae-a9aa-e6355108c659": {
+   "repo": "diorama-tools",
+   "name": "디오라마 도구",
+   "featured": false,
+   "live": "",
+   "type": "original",
+   "desc": "디오라마 엔진 게임용 데이터 검증 도구: 캐릭터·적·스킬·아이템·대사·월드 JSON을 엔진 스키마로 검사하고 id 중복을 찾는다. 에디터와 QA 봇은 계획 단계.",
+   "category": "기타",
+   "date": "2026-12-07"
+  },
+  "42f76f2e-9097-8181-9705-f41716e0d62c": {
+   "repo": "diorama-engine",
+   "name": "디오라마 엔진",
+   "featured": false,
+   "live": "",
+   "type": "original",
+   "desc": "복셀 디오라마 RPG를 웹(three.js)으로 만드는 재사용 엔진: 복셀 렌더링, ATB 전투, 전투 위임(자동 전투) 정책, 장비 자동 추천, 대화·이동. 데모 게임은 샤드 아일즈.",
+   "category": "기타",
+   "date": "2026-12-07",
+   "score": 8
   }
  },
- "_gate_hash": "8d659e470684aad536264c395d221fca6f9c8416abb4abd6fa6500b276b820c4"
+ "_gate_hash": "9a9187c01328a31251e8f51e868fbc284fcd7683e5e136243d8898c6c8cad3d4"
 }
