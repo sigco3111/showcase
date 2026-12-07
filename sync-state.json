@@ -1,5 +1,5 @@
 {
- "synced_at": "2026-12-07T16:55:00+09:00",
+ "synced_at": "2026-12-08T04:18:00+09:00",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
   "41676f2e-9097-8048-a3d4-e8c6a08d780a": {
@@ -5884,7 +5884,31 @@
    "category": "기타",
    "date": "2026-12-07",
    "score": 8
+  },
+  "42f76f2e-9097-8100-82fd-ca15a1740282": {
+   "repo": "Tinsel-Alpha-benchmarks",
+   "name": "틴셀 알파 벤치마크",
+   "featured": true,
+   "live": "https://sigco3111.github.io/Tinsel-Alpha-benchmarks/",
+   "type": "original",
+   "desc": "Tinsel Alpha(세부 모델명·effort 미지정)가 같은 다섯 과제(근정전 브릭 모션·한강시 게임·모델 소개 페이지·단편 소설·USB OBS 컨트롤러)를 구현한 비교 기록 (과제 원문: 유튜버 코드팩토리 메타프롬프트, 원본 저장소 instinct-benchmarks)",
+   "category": "모델 벤치마크",
+   "date": "2026-12-07",
+   "screenshot": "https://github.com/sigco3111/Tinsel-Alpha-benchmarks/raw/HEAD/shots/palace-final.png",
+   "score": 7
+  },
+  "42f76f2e-9097-8152-bddf-d1ae8879f17e": {
+   "repo": "subq-savant-1.4-benchmarks",
+   "name": "서브큐 사반트 1.4 벤치마크",
+   "featured": true,
+   "live": "https://sigco3111.github.io/subq-savant-1.4-benchmarks/",
+   "type": "original",
+   "desc": "SubQ Savant 1.4(subquadratic/subq-savant-1.4, effort max)가 같은 다섯 과제(근정전 브릭 모션·한강시 게임·모델 소개 페이지·단편 소설·USB OBS 컨트롤러)를 구현한 비교 기록 (과제 원문: 유튜버 코드팩토리 메타프롬프트, 원본 저장소 i",
+   "category": "모델 벤치마크",
+   "date": "2026-12-07",
+   "screenshot": "https://github.com/sigco3111/subq-savant-1.4-benchmarks/raw/HEAD/assets/palace.png",
+   "score": 4.5
   }
  },
- "_gate_hash": "9a9187c01328a31251e8f51e868fbc284fcd7683e5e136243d8898c6c8cad3d4"
+ "_gate_hash": "e6d43802f73f5447e9e4bd69dae8a6a6890b35ee2e9d963923a6f335793755aa"
 }
