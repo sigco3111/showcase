@@ -443,8 +443,9 @@ function render() {
   } else if (state.kind === 'bench') {
     const benchFeat = filtered.filter(r => r.featured).sort(cmp);
     if (benchFeat.length || !filtering) out += featuredSection('bench', '모델 벤치마크', benchFeat);
-  } else {
+  } else if (state.kind === 'f-orig') {
     if (originals.length || !filtering) out += featuredSection('orig', '대표 원작', originals);
+  } else if (state.kind === 'f-fork') {
     if (forks.length || !filtering) out += featuredSection('fork', '대표 포크', forks);
   }
   if (experiments.length) {
@@ -462,7 +463,7 @@ function render() {
 
   document.getElementById('resultCount').textContent = filtering
     ? `전체 ${REPOS.length}개 중 ${filtered.length}개 표시`
-    : `전체 ${REPOS.length}개 · 대표 원작 ${originals.length} · 대표 포크 ${forks.length} · 실험 ${experiments.length} · 모델 벤치마크 ${REPOS.filter(r => r.category === '모델 벤치마크').length}`;
+    : `전체 ${REPOS.length}개 · 대표 원작 ${REPOS.filter(r => r.featured && r.type === 'original').length} · 대표 포크 ${REPOS.filter(r => r.featured && r.type === 'fork').length} · 실험 ${REPOS.filter(r => !r.featured).length} · 모델 벤치마크 ${REPOS.filter(r => r.category === '모델 벤치마크').length}`;
 
   const reset = document.getElementById('resetFilters');
   if (reset) reset.addEventListener('click', e => { e.preventDefault(); resetAll(); });
