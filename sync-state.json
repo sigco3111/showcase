@@ -1,5 +1,5 @@
 {
- "synced_at": "2026-12-07T04:15:00+09:00",
+ "synced_at": "2026-12-07T16:45:00+09:00",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
   "41676f2e-9097-8048-a3d4-e8c6a08d780a": {
@@ -804,7 +804,7 @@
    "live": "https://sigco3111.github.io/void-pulse/",
    "screenshot": "https://github.com/sigco3111/void-pulse/raw/HEAD/assets/screenshots/gameplay.jpg",
    "type": "fork",
-   "desc": "(슈팅) 무리를 뚫고 무기를 진화시켜 원자로를 탈환하는 네온 SF 생존 슈터. 브라우저 싱글 플레이 + 2-4인 LAN 협동. (원작: GameDev4Funs/void-pulse 한글화 포크)🔀🍴 [한글화/포크] (3D) (슈팅) 무리를 뚫고 무기를 진화시켜 원자로를 탈환하는 네온 SF",
+   "desc": "(슈팅) 무리를 뚫고 무기를 진화시켜 원자로를 탈환하는 네온 SF 생존 슈터. 브라우저 싱글 플레이 + 2-4인 LAN 협동. (원작: GameDev4Funs/void-pulse 한글화 포크)🔀🍴 [한글화/포크] (3D) (슈팅) 무리를 뚫고 무기를 진화시켜 원자로를 탈환하는 네온",
    "category": "3D",
    "date": "2026-10-13",
    "score": 8
@@ -4555,7 +4555,7 @@
    "screenshot": "https://github.com/sigco3111/muse-spark-1.3-benchmarks/raw/HEAD/1-palace2.png",
    "type": "original",
    "desc": "muse-spark-1.3이 같은 다섯 과제(근정전 브릭 모션·한강시 게임·모델 소개 페이지·단편 소설·USB OBS 컨트롤러)를 구현한 비교 기록 (과제 원문: 유튜버 코드팩토리 메타프롬프트, 원본 저장소 instinct-benchmarks)",
-   "category": "실험",
+   "category": "모델 벤치마크",
    "date": "2026-11-19",
    "score": 3
   },
@@ -4567,7 +4567,7 @@
    "screenshot": "https://github.com/sigco3111/instinct-benchmarks/raw/HEAD/1-palace-v2-hero.png",
    "type": "original",
    "desc": "Instinct가 같은 다섯 과제(근정전 브릭 모션·한강시 게임·모델 소개 페이지·단편 소설·USB OBS 컨트롤러)를 구현한 비교 기록 (과제 원문: 유튜버 코드팩토리 메타프롬프트, 사용자 제공)",
-   "category": "실험",
+   "category": "모델 벤치마크",
    "date": "2026-11-19",
    "score": 8
   },
@@ -4579,7 +4579,7 @@
    "screenshot": "https://github.com/sigco3111/vooy-benchmarks/raw/HEAD/screenshots/palace-exploded.png",
    "type": "original",
    "desc": "Vooy(AI 비서, 세부 모델명·effort 미지정)가 같은 다섯 과제(근정전 브릭 모션·한강시 게임·모델 소개 페이지·단편 소설·USB OBS 컨트롤러)를 구현한 비교 기록 (과제 원문: 유튜버 코드팩토리 메타프롬프트, 사용자 제공)",
-   "category": "실험",
+   "category": "모델 벤치마크",
    "date": "2026-11-19",
    "score": 6
   },
@@ -4591,7 +4591,7 @@
    "screenshot": "https://github.com/sigco3111/minimax-m3.1-flash-benchmarks/raw/HEAD/screenshots/index.png",
    "type": "original",
    "desc": "MiniMax-M3.1-Flash(OpenCode, effort max)가 같은 다섯 과제(근정전 브릭 모션·한강시 게임·모델 소개 페이지·단편 소설·USB OBS 컨트롤러)를 구현한 비교 기록 (과제 원문: 유튜버 코드팩토리 메타프롬프트, 원본 저장소 instinct-benchmark",
-   "category": "실험",
+   "category": "모델 벤치마크",
    "date": "2026-11-19",
    "score": 4
   },
@@ -4603,7 +4603,7 @@
    "screenshot": "https://github.com/sigco3111/pickle-benchmarks/raw/HEAD/screenshots/1-index.png",
    "type": "original",
    "desc": "Pickle이 같은 다섯 과제(근정전 브릭 모션·한강시 게임·모델 소개 페이지·단편 소설·USB OBS 컨트롤러)를 구현한 비교 기록 (과제 원문: 유튜버 코드팩토리 메타프롬프트, 원본 저장소 instinct-benchmarks)",
-   "category": "실험",
+   "category": "모델 벤치마크",
    "date": "2026-11-19",
    "score": 7
   },
@@ -4638,7 +4638,7 @@
    "live": "https://sigco3111.github.io/cold-boot-ko/",
    "screenshot": "https://github.com/sigco3111/cold-boot-ko/raw/HEAD/docs/1-screenshot-title-ko.png",
    "type": "fork",
-   "desc": "Doom 3에서 영감을 받은 심해 기지 배경 브라우저 FPS 호러 게임 한글화. 음성은 원작 영어 유지, 한국어 자막 표시 (원본 rossinek/cold-boot, 코드 라이선스 없음)",
+   "desc": "Doom 3에서 영감을 받은 심해 기지 배경 브라우저 FPS 호러 게임 한글화. 음성은 원작 영어 유지, 한국어 자막 표시 (원본 rossinek/cold-boot)",
    "category": "3D",
    "date": "2026-11-19",
    "score": 10
@@ -5604,13 +5604,14 @@
   "42c76f2e-9097-8195-b36f-dcb4dc174b84": {
    "repo": "guildmaster-agency",
    "name": "길드마스터: 에이전시",
-   "featured": false,
+   "featured": true,
    "live": "https://sigco3111.github.io/guildmaster-agency/",
    "type": "original",
    "desc": "도트 용병 길드 경영 RPG: 의뢰를 고르고 용병을 편성해 출정시키는 끝없는 위임형 경영 게임. 시설과 길드 등급에 따라 길드 홀이 자라난다.",
    "category": "2D게임",
-   "date": "2026-12-04",
-   "screenshot": "https://github.com/sigco3111/guildmaster-agency/raw/HEAD/docs/hall.png"
+   "date": "2026-12-07",
+   "screenshot": "https://github.com/sigco3111/guildmaster-agency/raw/HEAD/docs/hall.png",
+   "score": 6
   },
   "42c76f2e-9097-8113-a495-ffb068c369b1": {
    "repo": "aetheria-alchemist",
@@ -5786,14 +5787,15 @@
    "featured": false,
    "live": "https://sigco3111.github.io/the-grove/",
    "type": "fork",
-   "desc": "AI로 만든 게임·도구·실험 모음(수백 개 독립 HTML 페이지). 허브와 모든 섹션의 화면 문구·이야기를 한글화, README에 라이브 스크린샷 포함. 캔버스 글꼴 문구·코드 식별자·일부 이름 목록은 영어 유지 (원본 ealdent/the-grove, LICENSE 없음·재사용 금지",
+   "desc": "AI로 만든 게임·도구·실험 모음(수백 개 독립 HTML 페이지). 허브와 모든 섹션의 화면 문구·이야기를 한글화(원본 ealdent/the-grove, LICENSE 없음·재사용 금지 문구 없음, 크레딧 명시)",
    "category": "2D게임",
    "date": "2026-12-06",
-   "screenshot": "https://github.com/sigco3111/the-grove/raw/HEAD/docs/screenshots/hub.jpg"
+   "screenshot": "https://github.com/sigco3111/the-grove/raw/HEAD/docs/screenshots/hub.jpg",
+   "score": 7.5
   },
   "42e76f2e-9097-814b-b784-c01c8f287af1": {
    "repo": "brainless",
-   "name": "BRAINLESS (한글화)",
+   "name": "BRAINLESS",
    "featured": false,
    "live": "https://sigco3111.github.io/brainless/",
    "type": "fork",
@@ -5805,7 +5807,7 @@
   },
   "42e76f2e-9097-81ef-b86d-e0464b874ea7": {
    "repo": "GUILDWARD",
-   "name": "GUILDWARD (한글화)",
+   "name": "GUILDWARD",
    "featured": true,
    "live": "https://sigco3111.github.io/GUILDWARD/",
    "type": "fork",
@@ -5817,7 +5819,7 @@
   },
   "42e76f2e-9097-817f-a0cb-ff627adebd3e": {
    "repo": "an-infinite-world-exploration-and-fighting-game-glm-5.4",
-   "name": "무한 세계 탐험·전투 게임 (한글화)",
+   "name": "무한 세계 탐험·전투 게임",
    "featured": true,
    "live": "https://sigco3111.github.io/an-infinite-world-exploration-and-fighting-game-glm-5.4/",
    "type": "fork",
@@ -5825,7 +5827,7 @@
    "category": "2D게임",
    "date": "2026-12-06",
    "screenshot": "https://github.com/sigco3111/an-infinite-world-exploration-and-fighting-game-glm-5.4/raw/HEAD/docs/screenshots/ko-play.png",
-   "score": 8.5
+   "score": 8
   },
   "42e76f2e-9097-810e-b42b-dad66e3d7c38": {
    "repo": "ai-demo",
@@ -5850,7 +5852,18 @@
    "date": "2026-12-06",
    "screenshot": "https://github.com/sigco3111/chrometide/raw/HEAD/docs/images/ko-app.png",
    "score": 7.5
+  },
+  "42e76f2e-9097-81e3-b426-f1220b67658a": {
+   "repo": "hexrts-ko",
+   "name": "벡터 헥스 (VECTOR HEX)",
+   "featured": false,
+   "live": "https://sigco3111.github.io/hexrts-ko/",
+   "type": "fork",
+   "desc": "헥스 격자 위에서 질량·에너지 흐름을 다루는 실시간 전략 게임 한글판. 메뉴·HUD·유닛과 건물명·야전 교범·알림 한국어화, 싱글플레이만 가능 (원본 levkoldas/hexrts, LICENSE 없음, 크레딧 명시)",
+   "category": "3D",
+   "date": "2026-12-07",
+   "score": 6.5
   }
  },
- "_gate_hash": "969544ac194b38b55a8f9d7d2fa2f387124eec142e048a8d2c377ce0350c8788"
+ "_gate_hash": "8d659e470684aad536264c395d221fca6f9c8416abb4abd6fa6500b276b820c4"
 }
