@@ -1,5 +1,5 @@
 {
- "synced_at": "2026-12-08T04:18:00+09:00",
+ "synced_at": "2026-12-09T04:21:00+09:00",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
   "41676f2e-9097-8048-a3d4-e8c6a08d780a": {
@@ -1643,7 +1643,7 @@
    "featured": false,
    "live": null,
    "desc": "· TUI 자가개선 생태계 시뮬레이터",
-   "category": null,
+   "category": "CLI",
    "date": "2026-06-24",
    "score": 5
   },
@@ -1905,7 +1905,7 @@
    "featured": false,
    "live": null,
    "desc": "· 한국어 UI 라벨 + 32개 미니게임 통합 Launcher가 포함된 batgrl 갤러리. 원본 salt-die/batgrl(MIT)에서 파생된 독립 포크.",
-   "category": null,
+   "category": "CLI",
    "date": "2026-08-07",
    "score": 6
   },
@@ -1987,7 +1987,7 @@
    "featured": false,
    "live": "https://sigco3111.github.io/mingmo-game-korea/",
    "desc": "(액션) · 명말·협객행 갑신1644 — 순수 Canvas/JS 오픈월드 무협 게임 한국어화 버전",
-   "category": null,
+   "category": "2D게임",
    "date": "2026-08-12",
    "score": 6
   },
@@ -2037,7 +2037,7 @@
    "featured": false,
    "live": "https://bigjk.itch.io/end-of-eden",
    "desc": "(RPG) · \"Slay the Spire\"처럼 플레이하는 로그라이트 덱빌더 게임으로, 터미널에서 완전히 동작합니다",
-   "category": null,
+   "category": "CLI",
    "date": "2026-08-12",
    "score": 6
   },
@@ -3712,7 +3712,7 @@
    "name": "디아블록",
    "featured": false,
    "live": "https://sigco3111.github.io/diablock/",
-   "desc": "(디펜스) · 디아블로 스타일 자동 전투 디펜스 게임",
+   "desc": "(RPG) · 디아블로 스타일 자동 전투 디펜스 게임",
    "category": "3D",
    "date": "2026-08-15",
    "score": 6
@@ -5855,7 +5855,7 @@
   },
   "42e76f2e-9097-81e3-b426-f1220b67658a": {
    "repo": "hexrts-ko",
-   "name": "벡터 헥스 (VECTOR HEX)",
+   "name": "벡터 헥스",
    "featured": false,
    "live": "https://sigco3111.github.io/hexrts-ko/",
    "type": "fork",
@@ -5870,9 +5870,10 @@
    "featured": false,
    "live": "",
    "type": "original",
-   "desc": "디오라마 엔진 게임용 데이터 검증 도구: 캐릭터·적·스킬·아이템·대사·월드 JSON을 엔진 스키마로 검사하고 id 중복을 찾는다. 에디터와 QA 봇은 계획 단계.",
+   "desc": "디오라마 엔진 게임용 JSON 데이터 검증 도구 모음(Node.js, 외부 패키지 없음, MIT): 스키마 검증 validate, 깨진 참조·번역 누락 lint, 진행 불가·전투 밸런스·컷신 막힘·세이브 호환 QA 봇, 월드맵/맵/대사 HTML 미리보기 preview 4종. 샤드 아일즈",
    "category": "기타",
-   "date": "2026-12-07"
+   "date": "2026-12-07",
+   "score": 8
   },
   "42f76f2e-9097-8181-9705-f41716e0d62c": {
    "repo": "diorama-engine",
@@ -5908,7 +5909,55 @@
    "date": "2026-12-07",
    "screenshot": "https://github.com/sigco3111/subq-savant-1.4-benchmarks/raw/HEAD/assets/palace.png",
    "score": 4.5
+  },
+  "42f76f2e-9097-81c8-a5a7-dc82742deff3": {
+   "repo": "crease-and-blade",
+   "name": "크리스 앤 블레이드 (오리가미 사무라이 액션)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/crease-and-blade/",
+   "type": "fork",
+   "desc": "Three.js로 만든 2.5D 종이접기 사무라이 액션 어드벤처 '크리스 앤 블레이드'의 비공식 한국어판. 타이틀·HUD·5개 막 대사·튜토리얼·업그레이드 13종·도감·설정·결과 화면 번역과 한글 폰트 (원본 KunalSiyag/crease-and-blade, LICENSE 없음)",
+   "category": "3D",
+   "date": "2026-12-08",
+   "screenshot": "https://github.com/sigco3111/crease-and-blade/raw/HEAD/docs/screenshots/01-title.png",
+   "score": 8
+  },
+  "42f76f2e-9097-8176-9c17-e6b5423fe574": {
+   "repo": "terra-drill",
+   "name": "테라 드릴",
+   "featured": true,
+   "live": "https://sigco3111.github.io/terra-drill/",
+   "type": "original",
+   "desc": "붉은 행성을 푸르게 바꾸는 3D 복셀 테라포밍 클리커. 드릴 탭 채굴, 굴착 유닛 10종이 섬을 돌아다님, 스킬 트리 144개, 업적 32개와 시대 9단계 연출.",
+   "category": "3D",
+   "date": "2026-12-07",
+   "screenshot": "https://github.com/sigco3111/terra-drill/raw/HEAD/screenshots/01-start.png",
+   "score": 8
+  },
+  "42f76f2e-9097-8177-b6a3-f0942697ee09": {
+   "repo": "maple-run-fable-ko",
+   "name": "메이플 런",
+   "featured": true,
+   "live": "https://sigco3111.github.io/maple-run-fable-ko/",
+   "type": "fork",
+   "desc": "단풍 절정의 시골 철길을 달리는 엔드리스 러너 '메이플 런'(Claude Fable 5.2로 제작)의 비공식 한국어판. 타이틀·HUD·조작 안내·파워업·게임오버·나만의 러너 패널·오류 메시지 번역 (원본 nanha0130/maple-run-fable, 코드 MIT)",
+   "category": "3D",
+   "date": "2026-12-08",
+   "screenshot": "https://github.com/sigco3111/maple-run-fable-ko/raw/HEAD/docs/title.jpg",
+   "score": 7
+  },
+  "42f76f2e-9097-8112-b4c7-f87a4bb28e39": {
+   "repo": "arcade",
+   "name": "아케이드 (MiniMax M4 브라우저 게임 모음)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/arcade/",
+   "type": "fork",
+   "desc": "MiniMax M4가 만든 브라우저 게임 8종(폭풍 해안, 스파이어폴, 셰어워터 스카이 레이스, 돈라인 랠리, 골든아워 하울, 퍼들 월드, 얼음 동굴, 살아있는 디오라마)의 비공식 한국어판. 메뉴·HUD·조작 안내·결과 화면 번역과 한국어 허브 페이지 (원본 KunalSiyag/arca",
+   "category": "3D",
+   "date": "2026-12-08",
+   "screenshot": "https://github.com/sigco3111/arcade/raw/HEAD/screenshots/hub.jpg",
+   "score": 8
   }
  },
- "_gate_hash": "e6d43802f73f5447e9e4bd69dae8a6a6890b35ee2e9d963923a6f335793755aa"
+ "_gate_hash": "2a8874414b162b138fcd41cce032ba6cf4aaee10cac8b3df1cfdff4e0ecf07ba"
 }
