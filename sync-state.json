@@ -1,5 +1,5 @@
 {
- "synced_at": "2026-12-09T04:21:00+09:00",
+ "synced_at": "2026-12-10T04:25:00+09:00",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
   "41676f2e-9097-8048-a3d4-e8c6a08d780a": {
@@ -5957,7 +5957,102 @@
    "date": "2026-12-08",
    "screenshot": "https://github.com/sigco3111/arcade/raw/HEAD/screenshots/hub.jpg",
    "score": 8
+  },
+  "43176f2e-9097-81ad-9bea-ee53f2d5ef38": {
+   "repo": "DungeonForge-ko",
+   "name": "던전 포지 (DungeonForge)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/DungeonForge-ko/",
+   "type": "fork",
+   "desc": "브라우저에서 5 ft 격자로 판타지 던전을 짓고, 지형·시간대를 정한 뒤 1인칭으로 직접 걸어 탐험하는 3D 던전 에디터. 메뉴·팔레트·프리셋 맵 16종·전투/함정 로그·캐릭터 시트 전량 한국어화, 조사 자동 처리 헬퍼와 Noto Sans/Serif KR 웹폰트 적용. 원작: edmor",
+   "category": "3D",
+   "date": "2026-12-09",
+   "screenshot": "https://github.com/sigco3111/DungeonForge-ko/raw/HEAD/docs/start.png",
+   "score": 7.5
+  },
+  "43176f2e-9097-8147-ab8e-e6baed6730cf": {
+   "repo": "penny-to-penthouse-ko",
+   "name": "페니 투 펜트하우스 (Penny to Penthouse)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/penny-to-penthouse-ko/",
+   "type": "fork",
+   "desc": "무일푼에서 시작해 펜트하우스 입주를 노리는 3D 도시 인생 시뮬레이션 'Penny to Penthouse'의 비공식 한국어판. 타이틀·HUD·직업·사업·부동산·교통·펫·업적·게임 내 간판 등 사용자 대면 문자열 전수 한국어화, Noto Sans KR 적용 (원본 DQuanBui/penn",
+   "category": "3D",
+   "date": "2026-12-09",
+   "screenshot": "https://github.com/sigco3111/penny-to-penthouse-ko/raw/HEAD/docs/title.png",
+   "score": 8.5
+  },
+  "43176f2e-9097-8173-92af-d2be02b907ee": {
+   "repo": "pantastic",
+   "name": "판타스틱 · 빵 공방",
+   "featured": true,
+   "live": "https://sigco3111.github.io/pantastic/",
+   "type": "fork",
+   "desc": "아기자기 3D 제빵 경영 게임. 반죽·발효·장작 화덕 굽기부터 이웃 호감, 텃밭·낚시, 장날 콘테스트까지. 대사·UI·달력책·라디오·Canvas 표지 문자열 전량 한국어화. 한글 표시를 위해 Jua/Gaegu(OFL) 웹폰트를 DOM과 Canvas 양쪽에 배선하고 스페인어 문법 의존 로",
+   "category": "3D",
+   "date": "2026-12-09",
+   "screenshot": "https://github.com/sigco3111/pantastic/raw/HEAD/docs/capturas/title.png",
+   "score": 8.5
+  },
+  "43176f2e-9097-8143-8ab2-c0c454663c53": {
+   "repo": "vibeville-remake-Ember-1.1",
+   "name": "VIBEVILLE 뮤즈 엠버 1.1 Free",
+   "featured": true,
+   "live": "https://sigco3111.github.io/vibeville-remake-Ember-1.1/",
+   "type": "original",
+   "desc": "Three.js(TypeScript+Vite)로 재구현한 스타일라이즈 3D 해안 마을 탐험. 두 장면(사프론 리치·턴 인렛), 세 시간대(낮/황혼/밤), 걷는 여행자와 거위 4마리, 전 에셋 절차 생성 (원본 콘셉트: Danny Postma VIBEVILLE, 프롬프트 vibeville",
+   "category": "3D",
+   "date": "2026-12-09",
+   "screenshot": "https://github.com/sigco3111/vibeville-remake-Ember-1.1/raw/HEAD/shots/live_saffron_day.jpg",
+   "score": 7
+  },
+  "43176f2e-9097-81f0-90e3-ed47e4980728": {
+   "repo": "ceba",
+   "name": "세바 · 일곱 겹의 세계",
+   "featured": true,
+   "live": "https://sigco3111.github.io/ceba/",
+   "type": "fork",
+   "desc": "달콤한 양파 세바의 젤다 풍 3D 어드벤처(챕터 I·II). 대사·아이템·도감·지도·메뉴 전량 한국어화. 한글 표시를 위해 Galmuri 9(OFL) 비트맵 글리프 + 가짜 볼드를 게임의 픽셀 폰트 엔진에 내장. 원작: gavilanbe/ceba.",
+   "category": "3D",
+   "date": "2026-12-09",
+   "screenshot": "https://github.com/sigco3111/ceba/raw/HEAD/screenshots/title.png",
+   "score": 8
+  },
+  "43176f2e-9097-815a-8d44-f803300bb39f": {
+   "repo": "marble-fantasia",
+   "name": "마블 판타지아",
+   "featured": false,
+   "live": "https://sigco3111.github.io/marble-fantasia/",
+   "type": "original",
+   "desc": "시드로 트랙이 만들어지는 3D 판타지 구슬 레이스. 4개 세계(왕국의 성, 마법 숲, 수정 동굴, 용의 동굴), 특수구간 10종, 트랙 길이 입력, 응원 3회, 분석 그래프, 가상 코인 베팅. 구조물 파괴(범퍼, 기둥, 회전봉이 부딪치면 파편, 불꽃, 연기와 함께 박살, 메뉴에서 끄기",
+   "category": "3D",
+   "date": "2026-12-09",
+   "score": 6
+  },
+  "43176f2e-9097-81f2-9ba3-d31419a7784c": {
+   "repo": "Muse-Ember-1.1-benchmarks",
+   "name": "뮤즈 엠버 1.1 Free 벤치마크",
+   "featured": true,
+   "live": "https://sigco3111.github.io/Muse-Ember-1.1-benchmarks/",
+   "type": "original",
+   "desc": "Muse Ember 1.1 Free(OpenCode 하네스, 세부 effort 미지정)가 같은 다섯 과제(근정전 브릭 모션·한강시 게임·모델 소개 페이지·단편 소설·USB OBS 컨트롤러)를 구현한 비교 기록 (과제 원문: 유튜버 코드팩토리 메타프롬프트, 원본 저장소 instinct-b",
+   "category": "모델 벤치마크",
+   "date": "2026-12-09",
+   "screenshot": "https://github.com/sigco3111/Muse-Ember-1.1-benchmarks/raw/HEAD/shots/index.png",
+   "score": 7.5
+  },
+  "43176f2e-9097-8166-8cb9-f9df62c179d5": {
+   "repo": "Crux-Alpha-benchmarks",
+   "name": "크럭스 알파 벤치마크",
+   "featured": true,
+   "live": "https://sigco3111.github.io/Crux-Alpha-benchmarks/",
+   "type": "original",
+   "desc": "Crux Alpha(세부 모델명·effort 미지정)가 같은 다섯 과제(근정전 브릭 모션·한강시 게임·모델 소개 페이지·단편 소설·USB OBS 컨트롤러)를 구현한 비교 기록 (과제 원문: 유튜버 코드팩토리 메타프롬프트, 원본 저장소 instinct-benchmarks)",
+   "category": "모델 벤치마크",
+   "date": "2026-12-09",
+   "screenshot": "https://github.com/sigco3111/Crux-Alpha-benchmarks/raw/HEAD/shots/index-final.png",
+   "score": 4
   }
  },
- "_gate_hash": "2a8874414b162b138fcd41cce032ba6cf4aaee10cac8b3df1cfdff4e0ecf07ba"
+ "_gate_hash": "a6f0377c12891b174880b2e56b0b902f75c647413e7cad19b693072f93c84257"
 }
