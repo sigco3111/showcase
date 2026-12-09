@@ -384,7 +384,7 @@ function starHtml(s) {
 
 function card(r) {
   const L = LR(r);
-  const cornerBadge = `<span class="thumb-kind">${r.type === 'original' ? S().kFOrig : S().kFFork}</span>`;
+  const cornerBadge = `<span class="thumb-kind">${r.category === '모델 벤치마크' ? S().kBench : (r.type === 'original' ? S().kFOrig : S().kFFork)}</span>`;
   const thumb = r.screenshot
     ? `<div class="thumb">${cornerBadge}<img src="${esc(r.screenshot)}" alt="${esc(tr(S().shotAlt, {name: L.name}))}" loading="lazy"></div>`
     : `<div class="thumb">${cornerBadge}${S().noThumb}</div>`;
