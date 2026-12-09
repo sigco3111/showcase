@@ -450,10 +450,10 @@ function renderChips() {
 renderChips();
 
 function matches(r) {
-  if (state.kind === 'f-orig' && !(r.featured && r.type === 'original')) return false;
+  if (state.kind === 'f-orig' && !(r.featured && r.type === 'original' && r.category !== '모델 벤치마크')) return false;
   if (state.kind === 'bench' && r.category !== '모델 벤치마크') return false;
-  if (state.kind === 'f-fork' && r.type !== 'fork') return false;
-  if (state.kind === 'exp' && r.featured) return false;
+  if (state.kind === 'f-fork' && (r.type !== 'fork' || r.category === '모델 벤치마크')) return false;
+  if (state.kind === 'exp' && (r.featured || r.category === '모델 벤치마크')) return false;
   if (state.cat !== '전체' && r.category !== state.cat) return false;
   if (state.q) {
     const t = I18N_REPOS[r.repo] || {};
@@ -503,9 +503,9 @@ function render() {
   document.getElementById('resultCount').textContent = filtering
     ? tr(S().countFiltered, { total: REPOS.length, n: filtered.length })
     : tr(S().countAll, { total: REPOS.length,
-        fo: REPOS.filter(r => r.featured && r.type === 'original').length,
-        ff: REPOS.filter(r => r.featured && r.type === 'fork').length,
-        ex: REPOS.filter(r => !r.featured).length,
+        fo: REPOS.filter(r => r.featured && r.type === 'original' && r.category !== '모델 벤치마크').length,
+        ff: REPOS.filter(r => r.featured && r.type === 'fork' && r.category !== '모델 벤치마크').length,
+        ex: REPOS.filter(r => !r.featured && r.category !== '모델 벤치마크').length,
         bench: REPOS.filter(r => r.category === '모델 벤치마크').length });
 
   const reset = document.getElementById('resetFilters');
