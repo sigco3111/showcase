@@ -1,5 +1,5 @@
 {
- "synced_at": "2026-12-10T04:25:00+09:00",
+ "synced_at": "2026-12-11T04:22:00+09:00",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
   "41676f2e-9097-8048-a3d4-e8c6a08d780a": {
@@ -5960,7 +5960,7 @@
   },
   "43176f2e-9097-81ad-9bea-ee53f2d5ef38": {
    "repo": "DungeonForge-ko",
-   "name": "던전 포지 (DungeonForge)",
+   "name": "던전 포지 툴",
    "featured": true,
    "live": "https://sigco3111.github.io/DungeonForge-ko/",
    "type": "fork",
@@ -5972,7 +5972,7 @@
   },
   "43176f2e-9097-8147-ab8e-e6baed6730cf": {
    "repo": "penny-to-penthouse-ko",
-   "name": "페니 투 펜트하우스 (Penny to Penthouse)",
+   "name": "페니 투 펜트하우스",
    "featured": true,
    "live": "https://sigco3111.github.io/penny-to-penthouse-ko/",
    "type": "fork",
@@ -6001,7 +6001,7 @@
    "live": "https://sigco3111.github.io/vibeville-remake-Ember-1.1/",
    "type": "original",
    "desc": "Three.js(TypeScript+Vite)로 재구현한 스타일라이즈 3D 해안 마을 탐험. 두 장면(사프론 리치·턴 인렛), 세 시간대(낮/황혼/밤), 걷는 여행자와 거위 4마리, 전 에셋 절차 생성 (원본 콘셉트: Danny Postma VIBEVILLE, 프롬프트 vibeville",
-   "category": "3D",
+   "category": "모델 벤치마크",
    "date": "2026-12-09",
    "screenshot": "https://github.com/sigco3111/vibeville-remake-Ember-1.1/raw/HEAD/shots/live_saffron_day.jpg",
    "score": 7
@@ -6052,7 +6052,102 @@
    "date": "2026-12-09",
    "screenshot": "https://github.com/sigco3111/Crux-Alpha-benchmarks/raw/HEAD/shots/index-final.png",
    "score": 4
+  },
+  "43276f2e-9097-8112-8c0b-ce4d616ed817": {
+   "repo": "meokgil",
+   "name": "먹길 (墨路)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/meokgil/",
+   "type": "original",
+   "desc": "bridge-jump 오마주의 수묵화 원탭 다리 게임. 꾹 눌러 먹 획을 긋고 떼면 쓰러져 다리가 됨. 4단 판정(완벽/좋음/아슬아슬/미스), 화룡점정 콤보(먹 번짐·얼룩·화면 물듦), 필운 콤보, 바람 시스템(구름 지표·유효길이 가감), 5콤보 일필휘지 러시(2배·바람무시), 60초",
+   "category": "2D게임",
+   "date": "2026-12-10",
+   "screenshot": "https://github.com/sigco3111/meokgil/raw/HEAD/screenshots/1-title.png",
+   "score": 7
+  },
+  "43276f2e-9097-8138-8c0e-fef36f8803bd": {
+   "repo": "quirky-farm",
+   "name": "제멋대로 농장",
+   "featured": true,
+   "live": "https://sigco3111.github.io/quirky-farm/",
+   "type": "original",
+   "desc": "버릇 있는 동물 일꾼 6마리(염소·거북·양·닭·오리·소)를 17칸 작업 슬롯에 배치해 5일(하루 75초) 동안 작물을 파는 관찰형 농장 경영 게임.",
+   "category": "2D게임",
+   "date": "2026-12-10",
+   "screenshot": "https://github.com/sigco3111/quirky-farm/raw/HEAD/docs/screenshots/01-title.png",
+   "score": 6
+  },
+  "43276f2e-9097-8180-85d6-eb402b8daad0": {
+   "repo": "daily-sprite-demo",
+   "name": "일일 스프라이트 데모",
+   "featured": false,
+   "live": "https://sigco3111.github.io/daily-sprite-demo/",
+   "type": "original",
+   "desc": "AI가 매일 생성하는 쿼터뷰 8방향 JRPG/액션RPG 스프라이트를 브라우저에서 바로 데모 플레이하고 다운로드하는 플레이어. 캐릭터 선택 후 방향키/WASD 8방향 이동과 동작 버튼/단축키 애니메이션 재생, 캐릭터별 시트 PNG·메타데이터 JSON·전체 ZIP 다운로드. data/man",
+   "category": "2D게임",
+   "date": "2026-12-10",
+   "score": 8
+  },
+  "43276f2e-9097-8140-b8ee-faf229734fb1": {
+   "repo": "project-meridian",
+   "name": "프로젝트 메리디안",
+   "featured": true,
+   "live": "https://sigco3111.github.io/project-meridian/",
+   "type": "fork",
+   "desc": "Jdiller-86의 Project Meridian 비공식 한국어판. 손으로 그린 펜화 수채 스타일의 고전 감성 4X 전략 게임. UI·콘텐츠(문명·기술·유닛·건물 설명)·조언자 문구·튜토리얼·대백과 전량 한국어화, Noto Sans/Serif KR 폰트 적용, GitHub Pages",
+   "category": "2D게임",
+   "date": "2026-12-10",
+   "screenshot": "https://github.com/sigco3111/project-meridian/raw/HEAD/docs/ko/01-start.png",
+   "score": 8
+  },
+  "43176f2e-9097-817b-a097-e3e0fc043550": {
+   "repo": "bentos-box-ko",
+   "name": "벤토의 도시락",
+   "featured": true,
+   "live": "https://sigco3111.github.io/bentos-box-ko/",
+   "type": "fork",
+   "desc": "아내를 위해 만든 코지 3D 액션 디펜스 게임 Bento's Box의 비공식 한국어판. 분홍 기모노 고양이 벤토가 젓가락과 초롱불로 셰이드를 물리치고 도시락 버디 15종을 구출한다. three.js 단일 HTML, UI·컷신 대사·버디 스킬 등 294개 문자열 전량 한국어화, Jua·N",
+   "category": "3D",
+   "date": "2026-12-10",
+   "screenshot": "https://github.com/sigco3111/bentos-box-ko/raw/HEAD/docs/title.png",
+   "score": 7.5
+  },
+  "43176f2e-9097-81dc-be0d-c5dbb2af38f5": {
+   "repo": "ofppt-messanger",
+   "name": "메신저",
+   "featured": true,
+   "live": "https://sigco3111.github.io/ofppt-messanger/",
+   "type": "fork",
+   "desc": "Abeto의 Messenger를 AI로 재제작한 3D 소행성 메신저의 비공식 한국어판. three.js 기반, UI·대사 등 149개 항목 전량 한국어화(한→영→아 토글), 한글 LTR Canvas2D 텍스트 렌더러와 Noto Sans KR 폰트 적용. 원작: Abeto(Vicente",
+   "category": "3D",
+   "date": "2026-12-10",
+   "screenshot": "https://github.com/sigco3111/ofppt-messanger/raw/HEAD/docs/images/screenshot-1.png",
+   "score": 9
+  },
+  "43176f2e-9097-814e-a185-dba79792632b": {
+   "repo": "shard-isles",
+   "name": "샤드 아일즈",
+   "featured": true,
+   "live": "https://sigco3111.github.io/shard-isles/",
+   "type": "original",
+   "desc": "복셀 디오라마 위에 2D 픽셀 캐릭터를 사용한 RPG. 5부 30장, 퀘스트 92개, ATB 전투와 소환수, 위임(자동 전투), 장비·샤드, 필드 조우 게이지, 한국어/영어 전환.",
+   "category": "3D",
+   "date": "2026-12-10",
+   "screenshot": "https://github.com/sigco3111/shard-isles/raw/HEAD/docs/screenshots/01-title.png",
+   "score": 5
+  },
+  "43176f2e-9097-8192-bbbf-e3d101c1c943": {
+   "repo": "brick-world",
+   "name": "브릭 월드",
+   "featured": true,
+   "live": "https://sigco3111.github.io/brick-world/",
+   "type": "fork",
+   "desc": "호숫가 장난감 블록 마을이 스스로 지어지는 힐링 드라이브. three.js WebGPU, 모든 에셋 코드 생성. 로딩 화면·HUD·조작 안내 전체 한국어화, 한국어 폰트 적용. 원작: StarKnightt/brick-world (MIT).",
+   "category": "3D",
+   "date": "2026-12-10",
+   "screenshot": "https://github.com/sigco3111/brick-world/raw/HEAD/screenshots/ko-hud-town.webp",
+   "score": 8.5
   }
  },
- "_gate_hash": "a6f0377c12891b174880b2e56b0b902f75c647413e7cad19b693072f93c84257"
+ "_gate_hash": "d09bcbf75ec44f0119de46e5fe342b46ad5a6178b8e8931dfec2f8539392f74b"
 }
