@@ -1,5 +1,5 @@
 {
- "synced_at": "2026-12-11T04:22:00+09:00",
+ "synced_at": "2026-12-12T04:24:00+09:00",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
   "41676f2e-9097-8048-a3d4-e8c6a08d780a": {
@@ -5439,7 +5439,7 @@
    "featured": true,
    "live": "https://sigco3111.github.io/one-prompt-worlds-ko/",
    "type": "fork",
-   "desc": "프롬프트 하나로 만든 브라우저 게임 23작 갤러리 한글판 (원본 shioa2006-game/ONE_PROMPT_WORLDS, 라이선스 없음)",
+   "desc": "프롬프트 하나로 만든 브라우저 게임 30작 갤러리 한글판 (원본 shioa2006-game/ONE_PROMPT_WORLDS, 라이선스 없음)",
    "category": "2D게임",
    "date": "2026-11-30",
    "screenshot": "https://github.com/sigco3111/one-prompt-worlds-ko/raw/HEAD/assets/thumbs/pon-forest-640.webp",
@@ -6077,17 +6077,6 @@
    "screenshot": "https://github.com/sigco3111/quirky-farm/raw/HEAD/docs/screenshots/01-title.png",
    "score": 6
   },
-  "43276f2e-9097-8180-85d6-eb402b8daad0": {
-   "repo": "daily-sprite-demo",
-   "name": "일일 스프라이트 데모",
-   "featured": false,
-   "live": "https://sigco3111.github.io/daily-sprite-demo/",
-   "type": "original",
-   "desc": "AI가 매일 생성하는 쿼터뷰 8방향 JRPG/액션RPG 스프라이트를 브라우저에서 바로 데모 플레이하고 다운로드하는 플레이어. 캐릭터 선택 후 방향키/WASD 8방향 이동과 동작 버튼/단축키 애니메이션 재생, 캐릭터별 시트 PNG·메타데이터 JSON·전체 ZIP 다운로드. data/man",
-   "category": "2D게임",
-   "date": "2026-12-10",
-   "score": 8
-  },
   "43276f2e-9097-8140-b8ee-faf229734fb1": {
    "repo": "project-meridian",
    "name": "프로젝트 메리디안",
@@ -6147,7 +6136,43 @@
    "date": "2026-12-10",
    "screenshot": "https://github.com/sigco3111/brick-world/raw/HEAD/screenshots/ko-hud-town.webp",
    "score": 8.5
+  },
+  "43376f2e-9097-81e9-93b7-fca615fe55fc": {
+   "repo": "voxchar-studio",
+   "name": "복셀 캐릭터 스튜디오",
+   "featured": true,
+   "live": "https://sigco3111.github.io/voxchar-studio/",
+   "type": "original",
+   "desc": "복셀 캐릭터를 조립하고 모션과 효과를 미리 본 뒤 외형 코드로 다른 게임에서 재사용하는 브라우저 도구.",
+   "category": "웹앱",
+   "date": "2026-12-11",
+   "screenshot": "https://github.com/sigco3111/voxchar-studio/raw/HEAD/docs/screenshots/wrapup/studio.png",
+   "score": 8
+  },
+  "43276f2e-9097-81a9-a894-ea57e372be6f": {
+   "repo": "qwen-4-35b-swarm-amberwick-farm",
+   "name": "앰버윅 농장",
+   "featured": true,
+   "live": "https://sigco3111.github.io/qwen-4-35b-swarm-amberwick-farm/",
+   "type": "fork",
+   "desc": "realcodebear의 Amberwick Farm 비공식 한국어판. Qwen 4 35B-A3B 오케스트레이터와 에이전트 팀이 만든 3D 농장 게임 — 밀 수확·판매로 농장을 키우고 트랙터/콤바인/동물/낚시/스킬 트리까지. 전체 UI·월드 간판·미니맵 한국어화, Noto Sans/Ser",
+   "category": "3D",
+   "date": "2026-12-11",
+   "screenshot": "https://github.com/sigco3111/qwen-4-35b-swarm-amberwick-farm/raw/HEAD/screenshots/42-shot-1-title.png",
+   "score": 7
+  },
+  "43276f2e-9097-8196-a43f-e1acd47e7e2c": {
+   "repo": "villagium",
+   "name": "빌리지움",
+   "featured": true,
+   "live": "https://sigco3111.github.io/villagium/",
+   "type": "original",
+   "desc": "주민이 스스로 짓고 일하고 마을을 지키는 모습을 살피며, 정책과 지원으로 간접 개입하는 마을 관찰 게임.",
+   "category": "3D",
+   "date": "2026-12-11",
+   "screenshot": "https://github.com/sigco3111/villagium/raw/HEAD/media/1-villagium-r41-pc-village.jpg",
+   "score": 8
   }
  },
- "_gate_hash": "d09bcbf75ec44f0119de46e5fe342b46ad5a6178b8e8931dfec2f8539392f74b"
+ "_gate_hash": "6d6430de6c42778dbeec5aace6efa033600de53ee3f6cd0ff97b530dbe0a99c2"
 }
