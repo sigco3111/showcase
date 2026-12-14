@@ -1,5 +1,5 @@
 {
- "synced_at": "2026-12-12T04:24:00+09:00",
+ "synced_at": "2026-12-15T04:40:00+09:00",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
   "41676f2e-9097-8048-a3d4-e8c6a08d780a": {
@@ -561,7 +561,7 @@
    "name": "Instinct 사용량 대시보드",
    "featured": false,
    "live": "https://sigco3111.github.io/instinct-usage-dashboard/",
-   "desc": "(시각화) Instinct 일일 사용량 대시보드 - GitHub Actions로 data/usage.json 기반 정적 빌드",
+   "desc": "(시각화) Instinct 일일 사용량 대시보드 - i1(작업별·통계·협업)+i2(날짜·총계) 두 페이지, GitHub Actions 정적 빌드, 라이트 테마",
    "category": "웹앱",
    "date": "2026-10-16",
    "score": 6
@@ -5439,7 +5439,7 @@
    "featured": true,
    "live": "https://sigco3111.github.io/one-prompt-worlds-ko/",
    "type": "fork",
-   "desc": "프롬프트 하나로 만든 브라우저 게임 30작 갤러리 한글판 (원본 shioa2006-game/ONE_PROMPT_WORLDS, 라이선스 없음)",
+   "desc": "프롬프트 하나로 만든 브라우저 게임 43작 갤러리 한글판 (원본 shioa2006-game/ONE_PROMPT_WORLDS, 라이선스 없음)",
    "category": "2D게임",
    "date": "2026-11-30",
    "screenshot": "https://github.com/sigco3111/one-prompt-worlds-ko/raw/HEAD/assets/thumbs/pon-forest-640.webp",
@@ -6172,7 +6172,91 @@
    "date": "2026-12-11",
    "screenshot": "https://github.com/sigco3111/villagium/raw/HEAD/media/1-villagium-r41-pc-village.jpg",
    "score": 8
+  },
+  "43676f2e-9097-81ca-ad02-d6acc981cdfc": {
+   "repo": "block-flare",
+   "name": "블록 플레어",
+   "featured": true,
+   "live": "https://sigco3111.github.io/block-flare/",
+   "type": "original",
+   "desc": "8×8 보드에서 블록을 배치해 가로·세로 줄을 지우는 웹 퍼즐. 점수와 콤보를 겨루는 클래식과 봉인·교차 미션을 푸는 16스테이지 어드벤처를 플레이할 수 있다. 클래식은 같은 브라우저에서 이어 할 수 있다.",
+   "category": "2D게임",
+   "date": "2026-12-14",
+   "screenshot": "https://github.com/sigco3111/block-flare/raw/HEAD/screenshots/ice-fever.png",
+   "score": 7
+  },
+  "43676f2e-9097-8141-9e9f-cc6b3bc5b2b0": {
+   "repo": "frost-and-fable-ko",
+   "name": "서리와 이야기",
+   "featured": true,
+   "live": "https://sigco3111.github.io/frost-and-fable-ko/",
+   "type": "fork",
+   "desc": "눈 내리는 크리스마스 마을을 스케이트·걷기·썰매로 돌아다니는 브라우저 게임 Frost & Fable의 비공식 한국어판. (원본 souranyp-stack/frost-and-fable, 원작 라이선스 미확인)",
+   "category": "3D",
+   "date": "2026-12-14",
+   "screenshot": "https://github.com/sigco3111/frost-and-fable-ko/raw/HEAD/docs/thumbnail.jpg",
+   "score": 6
+  },
+  "43676f2e-9097-81e7-8be4-fd41c319fc75": {
+   "repo": "bellfall-ko",
+   "name": "벨폴 (Bellfall) 한국어판",
+   "featured": true,
+   "live": "https://sigco3111.github.io/bellfall-ko/",
+   "type": "fork",
+   "desc": "세 개의 종을 울려 태양을 되찾는 3D 검술 게임의 한국어판.",
+   "category": "3D",
+   "date": "2026-12-14",
+   "screenshot": "https://github.com/sigco3111/bellfall-ko/raw/HEAD/1-bellfall-title.jpg",
+   "score": 7.5
+  },
+  "43676f2e-9097-81dd-9a97-ef126d625e3f": {
+   "repo": "night28",
+   "name": "스물여덟 번째 밤 (night28)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/night28/",
+   "type": "original",
+   "desc": "28일의 낮 동안 수련·생업·장비·주문으로 성문지기를 키워 약탈 두목의 습격을 막는 3D 복셀 액션 RPG. 실시간 막기·패리·회피 전투, 종탑 원정과 주문, 패배해도 성장이 남는 회귀 구조.",
+   "category": "3D",
+   "date": "2026-12-14",
+   "screenshot": "https://github.com/sigco3111/night28/raw/HEAD/docs/village.png",
+   "score": 6.5
+  },
+  "43676f2e-9097-8186-b445-f1d7d5ccf893": {
+   "repo": "neon-ouroboros-ko",
+   "name": "네온 우로보로스",
+   "featured": true,
+   "live": "https://sigco3111.github.io/neon-ouroboros-ko/",
+   "type": "fork",
+   "desc": "꼬리로 적을 감싸 연쇄 폭파하는 2D 네온 아케이드 액션 게임의 비공식 한국어판 (원작: benavt/neon-ouroboros)",
+   "category": "2D게임",
+   "date": "2026-12-14",
+   "screenshot": "https://github.com/sigco3111/neon-ouroboros-ko/raw/HEAD/docs/screenshots/game-desktop.png",
+   "score": 7.5
+  },
+  "43576f2e-9097-81f7-af92-e3a96cf2abee": {
+   "repo": "egg-rescue-squad-ko",
+   "name": "알 구조대 · Egg Rescue Squad 한국어판",
+   "featured": true,
+   "live": "https://sigco3111.github.io/egg-rescue-squad-ko/",
+   "type": "fork",
+   "desc": "드래곤이 잠든 틈에 알을 둥지로 구출하는 잠입 게임의 비공식 한국어판.",
+   "category": "2D게임",
+   "date": "2026-12-14",
+   "screenshot": "https://github.com/sigco3111/egg-rescue-squad-ko/raw/HEAD/4-title.jpg",
+   "score": 7
+  },
+  "43576f2e-9097-81fe-8e30-d64fc12f3354": {
+   "repo": "p99-ko",
+   "name": "P99 · 시스템 설계 생존기",
+   "featured": true,
+   "live": "https://sigco3111.github.io/p99-ko/",
+   "type": "fork",
+   "desc": "장비 배치와 장애 대응으로 트래픽을 버티는 시스템 설계 시뮬레이션의 비공식 한국어 게스트판. 로그인과 글로벌 순위 없이 브라우저에서 플레이합니다.",
+   "category": "2D게임",
+   "date": "2026-12-14",
+   "screenshot": "https://github.com/sigco3111/p99-ko/raw/HEAD/1-preview.png",
+   "score": 6.5
   }
  },
- "_gate_hash": "6d6430de6c42778dbeec5aace6efa033600de53ee3f6cd0ff97b530dbe0a99c2"
+ "_gate_hash": "7d01a91daccf1cbf912156c238ec966eb9011244fe9d72bac0c511b4013cad3a"
 }
