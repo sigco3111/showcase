@@ -1,5 +1,5 @@
 {
- "synced_at": "2026-12-16T04:41:00+09:00",
+ "synced_at": "2026-12-17T04:42:00+09:00",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
   "41676f2e-9097-8048-a3d4-e8c6a08d780a": {
@@ -351,7 +351,7 @@
    "live": "https://sigco3111.github.io/game-asset-catalog/",
    "screenshot": "https://github.com/sigco3111/game-asset-catalog/raw/HEAD/4-game-asset-catalog.jpg",
    "type": "original",
-   "desc": "재사용 게임 에셋 도서관 - 151개 팩을 검색·필터·미리보기로 찾는 사이트 (출처·라이선스 표시, catalog.csv로 자동 갱신)",
+   "desc": "재사용 게임 에셋 도서관 - 3,277개 팩을 검색·필터·미리보기로 찾는 사이트 (출처·라이선스·다운로드 용량 표시, catalog.csv로 자동 갱신)",
    "category": "기타",
    "date": "2026-10-28",
    "score": 10
@@ -831,7 +831,7 @@
    "desc": "(레이싱) 비 내리는 수직 도시를 달리고 날아다니는 브라우저 3D 게임",
    "category": "3D",
    "date": "2026-10-12",
-   "score": 10
+   "score": 8
   },
   "3f776f2e-9097-8121-9754-d18dd4b4665f": {
    "repo": "invisible-cities-opus-5.5",
@@ -6199,7 +6199,7 @@
   },
   "43676f2e-9097-81e7-8be4-fd41c319fc75": {
    "repo": "bellfall-ko",
-   "name": "벨폴 (Bellfall) 한국어판",
+   "name": "벨폴 (Bellfall)",
    "featured": true,
    "live": "https://sigco3111.github.io/bellfall-ko/",
    "type": "fork",
@@ -6257,16 +6257,6 @@
    "screenshot": "https://github.com/sigco3111/p99-ko/raw/HEAD/1-preview.png",
    "score": 6.5
   },
-  "43776f2e-9097-81cc-94a3-cd45af801ef5": {
-   "repo": "neon-circuit",
-   "name": "네온 서킷",
-   "featured": false,
-   "live": "https://sigco3111.github.io/neon-circuit/",
-   "type": "original",
-   "desc": "Canicas Astra 오마주 관전형 구슬 레이스. 이름이 구슬이 되어 네온 트랙을 내려감. 결정론 물리(시드 리플레이), 6구간+보스 네온 로봇, 서프라이즈 박스 5종, 거리 4단계, 슬로모션 포토피니시, 픽셀FX 이펙트, Galmuri11, WebAudio 합성 사운드, 명단 프리",
-   "category": "2D게임",
-   "date": "2026-12-15"
-  },
   "43776f2e-9097-811b-84d5-ecb20924a729": {
    "repo": "ProcThreeTree",
    "name": "트리젠 스튜디오",
@@ -6281,7 +6271,7 @@
   },
   "43776f2e-9097-81b4-9c1f-f33344716ecf": {
    "repo": "solaris-pinball-ko",
-   "name": "SOLARIS N°4 아트데코 핀볼 한국어판",
+   "name": "SOLARIS N°4 아트데코 핀볼",
    "featured": true,
    "live": "https://sigco3111.github.io/solaris-pinball-ko/",
    "type": "fork",
@@ -6293,7 +6283,7 @@
   },
   "43776f2e-9097-81f1-99f4-fb208716d2aa": {
    "repo": "flinch-ko",
-   "name": "FLINCH 리프트 레이서 한국어판",
+   "name": "FLINCH 리프트 레이서",
    "featured": true,
    "live": "https://sigco3111.github.io/flinch-ko/",
    "type": "fork",
@@ -6305,7 +6295,7 @@
   },
   "43776f2e-9097-81c9-9d8a-d0d82aca1679": {
    "repo": "echoes-of-the-empyrean-ko",
-   "name": "천궁의 잔향 (Echoes of the Empyrean) 한국어판",
+   "name": "천궁의 잔향 (Echoes of the Empyrean)",
    "featured": true,
    "live": "https://sigco3111.github.io/echoes-of-the-empyrean-ko/",
    "type": "fork",
@@ -6317,7 +6307,7 @@
   },
   "43776f2e-9097-8114-9fe9-dfecf43ee3d3": {
    "repo": "tokyo-platform-ko",
-   "name": "고엔지역 (Tokyo Platform) 한국어판",
+   "name": "고엔지역 (Tokyo Platform)",
    "featured": true,
    "live": "https://sigco3111.github.io/tokyo-platform-ko/",
    "type": "fork",
@@ -6374,7 +6364,114 @@
    "date": "2026-12-15",
    "screenshot": "https://github.com/sigco3111/sun-knight/raw/HEAD/preview/Sun-Knight-Poster.jpg",
    "score": 10
+  },
+  "43876f2e-9097-81f0-8140-d60ea75e7f4d": {
+   "repo": "cloud-appraiser",
+   "name": "구름 감정사",
+   "featured": true,
+   "live": "https://sigco3111.github.io/cloud-appraiser/",
+   "type": "original",
+   "desc": "의뢰 사진의 구름을 복원하는 웹 추리 퍼즐.",
+   "category": "3D",
+   "date": "2026-12-16",
+   "screenshot": "https://github.com/sigco3111/cloud-appraiser/raw/HEAD/case.png",
+   "score": 7
+  },
+  "43876f2e-9097-8136-a765-de838342f1ff": {
+   "repo": "mykonos-island-voxels-ko",
+   "name": "미코노스 복셀 섬",
+   "featured": false,
+   "live": "https://sigco3111.github.io/mykonos-island-voxels-ko/",
+   "type": "fork",
+   "desc": "지중해 미코노스를 닮은 14×14 섬을 자유롭게 꾸미는 등각 투영 복셀 샌드박스.",
+   "category": "3D",
+   "date": "2026-12-16",
+   "score": 7
+  },
+  "43876f2e-9097-8107-8384-d478356577a3": {
+   "repo": "video-to-game-ko",
+   "name": "플레이어블 월드",
+   "featured": true,
+   "live": "https://sigco3111.github.io/video-to-game-ko/",
+   "type": "fork",
+   "desc": "Lovis Odin의 Playable Worlds 웹 게임 31편을 한국어로 소개하는 카탈로그. 생성 영상과 원작 게임을 한 카드에서 비교하고, 프롬프트·조작법·fal 모델·생성 에셋을 볼 수 있습니다. 상단에 제작 과정과 원작 Video to Game 스킬 안내가 있습니다.",
+   "category": "웹앱",
+   "date": "2026-12-16",
+   "screenshot": "https://github.com/sigco3111/video-to-game-ko/raw/HEAD/catalog-preview.jpg",
+   "score": 8
+  },
+  "43876f2e-9097-8119-bfa7-e943f3fa5e93": {
+   "repo": "port-solana-ko",
+   "name": "포트 솔라나",
+   "featured": true,
+   "live": "https://sigco3111.github.io/port-solana-ko/",
+   "type": "fork",
+   "desc": "기원 10,000년, 초지능 AI 메리디안이 관리하는 절차적 오픈월드 도시 게임의 한국어판",
+   "category": "3D",
+   "date": "2026-12-16",
+   "screenshot": "https://github.com/sigco3111/port-solana-ko/raw/HEAD/docs/screenshots/city-mobile.png",
+   "score": 7
+  },
+  "43876f2e-9097-8146-90fe-e04ffe95c838": {
+   "repo": "cloud-lab-ko",
+   "name": "클라우드 랩",
+   "featured": true,
+   "live": "https://sigco3111.github.io/cloud-lab-ko/",
+   "type": "fork",
+   "desc": "시드로 만든 입체 구름을 WebGL 2로 실시간 렌더링하는 엔진과 자동 비행 체험의 한국어판.",
+   "category": "3D",
+   "date": "2026-12-16",
+   "screenshot": "https://github.com/sigco3111/cloud-lab-ko/raw/HEAD/docs/studio-desktop.png",
+   "score": 9
+  },
+  "43776f2e-9097-8141-a1bf-ccdf112d2479": {
+   "repo": "voidlight-640",
+   "name": "보이드라이트 뎁스 (Voidlight Depths)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/voidlight-640/",
+   "type": "fork",
+   "desc": "M5Stack 롤링 액션 Voidlight Depths의 브라우저 포팅. 원본 320×240을 실제 640×480 렌더링으로 상향하고 전면 한글화한 프로토타입. (원작 MIT)",
+   "category": "3D",
+   "date": "2026-12-16",
+   "screenshot": "https://github.com/sigco3111/voidlight-640/raw/HEAD/docs/screenshots/title.png",
+   "score": 8
+  },
+  "43776f2e-9097-8130-bb10-d92e41f4e76d": {
+   "repo": "wujin-park",
+   "name": "우진공원 (Wujin Park)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/wujin-park/",
+   "type": "fork",
+   "desc": "빗속 공원을 지나는 열 정류장 1인칭 버스 투어(Three.js)의 포크. 기본 언어를 한국어로 바꾸고, 정류장 자동 저장·이어 타기와 차창 엽서 PNG 저장을 추가했습니다.",
+   "category": "3D",
+   "date": "2026-12-16",
+   "screenshot": "https://github.com/sigco3111/wujin-park/raw/HEAD/docs/screenshots/boarding-ko.png",
+   "score": 8.5
+  },
+  "43776f2e-9097-8155-9710-fbe81008acbc": {
+   "repo": "low-sun",
+   "name": "로우 선",
+   "featured": true,
+   "live": "https://sigco3111.github.io/low-sun/",
+   "type": "fork",
+   "desc": "순수 WebGL2 브라우저 드라이빙·크래시 게임 Low Sun 한글화. (원작 MIT)",
+   "category": "3D",
+   "date": "2026-12-16",
+   "screenshot": "https://github.com/sigco3111/low-sun/raw/HEAD/docs/screenshot-title.png",
+   "score": 10
+  },
+  "43776f2e-9097-81b3-bc88-e510defeccf7": {
+   "repo": "blastyard",
+   "name": "블라스트야드",
+   "featured": true,
+   "live": "https://sigco3111.github.io/blastyard/",
+   "type": "fork",
+   "desc": "12개 스테이지의 3D 철거 퍼즐 게임. 메뉴, 도움말, 결과 화면, 트레일러 페이지를 한글화했습니다.",
+   "category": "3D",
+   "date": "2026-12-16",
+   "screenshot": "https://github.com/sigco3111/blastyard/raw/HEAD/ko-game.jpg",
+   "score": 7.5
   }
  },
- "_gate_hash": "a408208d50aab42291f8fff84bda2df556a22693005738798fb6b64b4eb3e86c"
+ "_gate_hash": "76ab3e1c8db2bcbee664039021c9cbe8109c0935f979f18e71d479b45a7f4f35"
 }
