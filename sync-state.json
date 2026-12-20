@@ -1,7 +1,17 @@
 {
- "synced_at": "2026-12-19T19:41:33.250Z",
+ "synced_at": "2026-12-20T19:42:01.191Z",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
+  "43c76f2e-9097-81c3-ae31-f9674c581afa": {
+   "repo": "three-lighting-lab",
+   "name": "광원 연구실",
+   "featured": false,
+   "live": "https://sigco3111.github.io/three-lighting-lab/",
+   "type": "original",
+   "desc": "Three.js 조명 프리셋 36종을 인물·영화·도시·제품 장면에서 비교하고, 강도·방향·색상 설정 코드와 모듈을 가져가는 웹 데모.",
+   "category": "3D",
+   "date": "2026-12-20"
+  },
   "43b76f2e-9097-817b-a367-da764cc1421c": {
    "repo": "mixamo-pixel-sprites-ko",
    "name": "믹사모 픽셀 스프라이트",
@@ -6400,5 +6410,5 @@
    "date": "2026-08-27"
   }
  },
- "_gate_hash": "cae2f9c2bba8fddef8383cb626ebeb123f78aa5905f01941ede597430392e607"
+ "_gate_hash": "cfec7cb62cc8a7417bcc7ed23193853f21137b9c1a5e6d71a2b9fd8f955b4a7f"
 }
