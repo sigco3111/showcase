@@ -1,26 +1,290 @@
 {
- "synced_at": "2026-12-20T19:42:01.191Z",
+ "synced_at": "2026-12-22T09:02:29.790Z",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
+  "43e76f2e-9097-81b9-951a-cb6be531e617": {
+   "repo": "low-sun-flight-ko",
+   "name": "로우 선: 제트 비행",
+   "featured": true,
+   "live": "https://sigco3111.github.io/low-sun-flight-ko/",
+   "type": "fork",
+   "desc": "3D 유화풍 풍경 네 곳을 제트기로 나는 브라우저 게임. 자유 비행, 게이트 레이스, 공중전. 비공식 한글판.",
+   "category": "3D",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/low-sun-flight-ko/raw/HEAD/docs/ko-free.jpg"
+  },
+  "43e76f2e-9097-8108-a394-f16a1657e743": {
+   "repo": "tsubunova-ko",
+   "name": "TsubuNova",
+   "featured": false,
+   "live": null,
+   "type": "fork",
+   "desc": "게임용 3D 효과를 편집하고 Unreal Engine·Unity·Godot용 패키지와 투명 PNG 플립북으로 내보내는 TsubuNova의 한국어 로컬 다운로드판.",
+   "category": "웹앱",
+   "date": "2026-12-22"
+  },
+  "43e76f2e-9097-81cb-a0b3-c0df86764bf3": {
+   "repo": "InsideBuilding",
+   "name": "인사이드 빌딩: 퇴근 시간 이후",
+   "featured": true,
+   "live": "https://sigco3111.github.io/InsideBuilding/",
+   "type": "fork",
+   "desc": "저녁 8시 12분의 건물에서 99명의 밤을 관찰하고 여덟 이야기를 모으는 3D 게임.",
+   "category": "3D",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/InsideBuilding/raw/HEAD/media/ko-play.jpg"
+  },
+  "43e76f2e-9097-8129-9e85-f1b786bd5677": {
+   "repo": "christmas-island-book",
+   "name": "바다에 떨어진 별",
+   "featured": true,
+   "live": "https://sigco3111.github.io/christmas-island-book/",
+   "type": "fork",
+   "desc": "바다에 떨어진 별을 집으로 데려다주는 6장짜리 3D 크리스마스 팝업북.",
+   "category": "3D",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/christmas-island-book/raw/HEAD/ko-cover.jpg"
+  },
+  "43e76f2e-9097-815d-9ca2-d75355586351": {
+   "repo": "MetalSug4D",
+   "name": "메탈 슈그 4D",
+   "featured": true,
+   "live": "https://sigco3111.github.io/MetalSug4D/",
+   "type": "fork",
+   "desc": "강변 전초기지 공격을 8가지 시점으로 플레이하는 브라우저 액션 게임의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/MetalSug4D/raw/HEAD/ko-title.jpg"
+  },
+  "43e76f2e-9097-812b-9ad4-f3479fbb7e74": {
+   "repo": "nao-acorde-o-gigante",
+   "name": "거인을 깨우지 마!",
+   "featured": true,
+   "live": "https://sigco3111.github.io/nao-acorde-o-gigante/",
+   "type": "fork",
+   "desc": "잠든 거인의 굴에서 알을 가져와 농장까지 달아나는 3D 잠입 게임의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/nao-acorde-o-gigante/raw/HEAD/ko-title.jpg"
+  },
+  "43e76f2e-9097-8123-9165-f502d2fdddea": {
+   "repo": "singularity-game-ko",
+   "name": "싱귤래리티 게임",
+   "featured": true,
+   "live": "https://sigco3111.github.io/singularity-game-ko/",
+   "type": "fork",
+   "desc": "2027~2032년 AI 정책 17가지를 선택하고, 300개 시뮬레이션의 2045년 결말을 3D 섬과 지표, 결과표로 살펴보는 브라우저 게임.",
+   "category": "3D",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/singularity-game-ko/raw/HEAD/singularity-start.webp"
+  },
+  "43e76f2e-9097-818b-99ca-db38a0cd3be2": {
+   "repo": "dustwake-ko",
+   "name": "더스트웨이크",
+   "featured": true,
+   "live": "https://sigco3111.github.io/dustwake-ko/",
+   "type": "fork",
+   "desc": "가상의 사막 베스퍼 메사를 내려가는 1인칭 산악자전거 게임의 한국어판. 3개 코스, 대회·자유 주행·수업, 19개 트릭 도전, 고스트와 리플레이를 지원",
+   "category": "3D",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/dustwake-ko/raw/HEAD/out/dustwake-ko-route.jpg"
+  },
+  "43e76f2e-9097-8117-8adb-d7521976479e": {
+   "repo": "emberwick-demo-ko",
+   "name": "엠버윅",
+   "featured": true,
+   "live": "https://sigco3111.github.io/emberwick-demo-ko/",
+   "type": "fork",
+   "desc": "꺼진 등불을 다시 밝히는 픽셀 메트로배니아 데모. 잿빛 시설과 뿌리 아래의 정원을 탐험하며 새 능력으로 막힌 길을 엽니다.",
+   "category": "2D게임",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/emberwick-demo-ko/raw/HEAD/emberwick-ko-play.png"
+  },
+  "43e76f2e-9097-81d0-8c86-db146685d3ae": {
+   "repo": "ana-4d-ko",
+   "name": "아나: 4차원 퍼즐",
+   "featured": true,
+   "live": "https://sigco3111.github.io/ana-4d-ko/",
+   "type": "fork",
+   "desc": "4차원 세계의 3차원 단면을 탐험하는 퍼즐 게임. 세계를 접어 숨은 통로를 열고, 발판에 불을 켜 포털에 도착합니다.",
+   "category": "3D",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/ana-4d-ko/raw/HEAD/ana-ko-play.png"
+  },
+  "43e76f2e-9097-81c9-ac3d-e0b9d536acea": {
+   "repo": "pocket-ecosystem-ko",
+   "name": "째깍, 멸종!",
+   "featured": true,
+   "live": "https://sigco3111.github.io/pocket-ecosystem-ko/",
+   "type": "fork",
+   "desc": "회중시계 속 섬에서 규칙을 정하고 12년 동안 여섯 종의 생존을 지켜보는 3D 생태계 시뮬레이션.",
+   "category": "3D",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/pocket-ecosystem-ko/raw/HEAD/ko-setup.jpg"
+  },
+  "43e76f2e-9097-811f-8d84-d550e428ed8d": {
+   "repo": "mate-o-muerte-ko",
+   "name": "마테 오 무에르테",
+   "featured": true,
+   "live": "https://sigco3111.github.io/mate-o-muerte-ko/",
+   "type": "fork",
+   "desc": "마테 잎을 되찾기 위해 싸우는 2D 레트로 런앤건. 기본 10스테이지와 비밀 스테이지, 같은 화면 2인 협동을 지원합니다.",
+   "category": "2D게임",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/mate-o-muerte-ko/raw/HEAD/docs/img/ko-play.jpg"
+  },
+  "43e76f2e-9097-816c-8846-fa1035117725": {
+   "repo": "rainline-ko",
+   "name": "레인라인",
+   "featured": true,
+   "live": "https://sigco3111.github.io/rainline-ko/",
+   "type": "fork",
+   "desc": "비 내리는 숲길 코스 3종을 달리는 3D 랠리 타임 트라이얼. 코스 선택, 주행 안내, 기록과 메달을 한국어로 표시합니다.",
+   "category": "3D",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/rainline-ko/raw/HEAD/docs/shots/in-car.jpg"
+  },
+  "43e76f2e-9097-81e8-b4cb-fa46a7c6dca7": {
+   "repo": "daily-sprite-demo",
+   "name": "일일 스프라이트 데모",
+   "featured": false,
+   "live": "https://sigco3111.github.io/daily-sprite-demo/",
+   "type": "original",
+   "desc": "3D 캐릭터와 모션을 8방향 2D 스프라이트로 렌더링해 브라우저에서 보고 조작하는 데모. 스프라이트 시트 PNG, 메타데이터 JSON, 출처 문서를 담은 전체 ZIP을 내려받을 수 있다.",
+   "category": "2D게임",
+   "date": "2026-12-22"
+  },
+  "43d76f2e-9097-81e7-bdee-efb0404de61b": {
+   "repo": "jaksim-ko",
+   "name": "잭심",
+   "featured": true,
+   "live": "https://sigco3111.github.io/jaksim-ko/",
+   "type": "fork",
+   "desc": "자카르타 중심부의 건물, 도로, 철도와 날씨를 표현하는 3D 도시 디오라마. 지도 조작판, 시간·날씨와 카메라 설정을 한국어로 옮겼습니다.",
+   "category": "3D",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/jaksim-ko/raw/HEAD/docs/screenshots/jakarta-diorama-overview.jpg"
+  },
+  "43d76f2e-9097-8177-aedf-f680ae9e6afb": {
+   "repo": "susuki-ko",
+   "name": "스스키",
+   "featured": true,
+   "live": "https://sigco3111.github.io/susuki-ko/",
+   "type": "fork",
+   "desc": "Rust·WebGPU로 픽셀 아트 단면을 쌓아 3D 장면을 그리는 엔진. 황혼의 들판, 레인스트라이크, 에게해 랠리 3종의 메뉴를 한국어로 옮겼습니다.",
+   "category": "3D",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/susuki-ko/raw/HEAD/docs/susuki-ko-launcher.png"
+  },
+  "43d76f2e-9097-818d-b3d5-e76e144b508e": {
+   "repo": "aura-clash-ui-ko",
+   "name": "오라 클래시 UI",
+   "featured": true,
+   "live": "https://sigco3111.github.io/aura-clash-ui-ko/",
+   "type": "fork",
+   "desc": "격투 게임 효과가 적용된 웹 컴포넌트 12종의 한국어 갤러리와 단독 데모. WebGL2와 Canvas2D로 기술 연출을 실시간 그립니다.",
+   "category": "시각화",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/aura-clash-ui-ko/raw/HEAD/ko-gallery.webp"
+  },
+  "43d76f2e-9097-81c2-a338-c51be15baeea": {
+   "repo": "weedsjs-ko",
+   "name": "위즈 JS 식물 연구실",
+   "featured": true,
+   "live": "https://sigco3111.github.io/weedsjs-ko/",
+   "type": "fork",
+   "desc": "Three.js 절차적 식물 라이브러리의 한국어 연구실 6종. 들판, 식물 도감, 덩굴, 접촉, 이끼, 조명을 WebGPU 또는 WebGL 2에서 실험합니다.",
+   "category": "3D",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/weedsjs-ko/raw/HEAD/ko-field.webp"
+  },
+  "43d76f2e-9097-81c5-94fb-d143d2f5ac87": {
+   "repo": "dust-ridge",
+   "name": "더스트 릿지",
+   "featured": true,
+   "live": "https://sigco3111.github.io/dust-ridge/",
+   "type": "fork",
+   "desc": "사륜구동 탐사차로 사막 네 지역과 체크포인트 16곳을 탐사하는 3D 오프로드 게임. 기존 등고선 지도에 이번 경로, 최대 좌우 기울기 위치, 브라우저에 저장한 비교 경로를 표시합니다.",
+   "category": "3D",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/dust-ridge/raw/HEAD/drive-history-map.webp"
+  },
+  "43d76f2e-9097-81c1-af70-c4adb90aff8d": {
+   "repo": "kairosoft-style-dot-generator",
+   "name": "카이로소프트 스타일 도트 생성기",
+   "featured": true,
+   "live": "https://sigco3111.github.io/kairosoft-style-dot-generator/",
+   "type": "original",
+   "desc": "도트 캐릭터와 아이소메트릭 방을 만들고, 소품·타일을 배치한 뒤 PNG와 방·게임용 ZIP으로 내보내는 비공식 픽셀 에셋 도구.",
+   "category": "웹앱",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/kairosoft-style-dot-generator/raw/HEAD/dot-workbench-desktop.png"
+  },
+  "43d76f2e-9097-81a3-8155-cfb60fb9b105": {
+   "repo": "xdragonslayer-ko",
+   "name": "엑스 드래곤슬레이어",
+   "featured": true,
+   "live": "https://sigco3111.github.io/xdragonslayer-ko/",
+   "type": "fork",
+   "desc": "사라진 염소를 찾아 버터칼 하나로 떠나는 캔버스 픽셀 액션 RPG. 직업 3종, 룬, 장비 강화, 클리어 타임 순위가 있는 비공식 한국어판.",
+   "category": "2D게임",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/xdragonslayer-ko/raw/HEAD/xds-title.png"
+  },
+  "43d76f2e-9097-81ac-bc48-ec3fa43777f8": {
+   "repo": "strada-ko",
+   "name": "스트라다",
+   "featured": true,
+   "live": "https://sigco3111.github.io/strada-ko/",
+   "type": "fork",
+   "desc": "알프스 호수에서 이탈리아 해안 등대까지 이어지는 24 km WebGL 2 드라이빙 게임 Strada의 한국어판. 자유 주행, 로드 레이스, 타임 트라이얼과 사진 모드를 지원",
+   "category": "3D",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/strada-ko/raw/HEAD/docs/screenshots/drive.webp"
+  },
+  "43d76f2e-9097-8110-8590-cd6260c7c984": {
+   "repo": "My-GPT6.3-Astra-Demos-ko",
+   "name": "아스트라 데모 3종",
+   "featured": true,
+   "live": "https://sigco3111.github.io/My-GPT6.3-Astra-Demos-ko/",
+   "type": "fork",
+   "desc": "서부 잠입 Dust and Deception, 해안 레이싱 Riviera Rush, 섬 도시 생활 City Days를 한곳에서 플레이하는 브라우저 게임 모음의 한국어판입니다.",
+   "category": "3D",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/My-GPT6.3-Astra-Demos-ko/raw/HEAD/docs/screenshots/collection.jpg"
+  },
+  "43d76f2e-9097-8111-951d-dd4fcfb19c1c": {
+   "repo": "thinking-orbs-ko",
+   "name": "싱킹 오브스",
+   "featured": true,
+   "live": "https://sigco3111.github.io/thinking-orbs-ko/",
+   "type": "fork",
+   "desc": "AI 상태를 보여 주는 점 애니메이션 9종의 한국어 데모",
+   "category": "시각화",
+   "date": "2026-12-22",
+   "screenshot": "https://github.com/sigco3111/thinking-orbs-ko/raw/HEAD/docs/screenshots/main-ko.png"
+  },
   "43c76f2e-9097-81c3-ae31-f9674c581afa": {
    "repo": "three-lighting-lab",
    "name": "광원 연구실",
-   "featured": false,
+   "featured": true,
    "live": "https://sigco3111.github.io/three-lighting-lab/",
    "type": "original",
    "desc": "Three.js 조명 프리셋 36종을 인물·영화·도시·제품 장면에서 비교하고, 강도·방향·색상 설정 코드와 모듈을 가져가는 웹 데모.",
    "category": "3D",
-   "date": "2026-12-20"
+   "date": "2026-12-20",
+   "screenshot": "https://github.com/sigco3111/three-lighting-lab/raw/HEAD/lab-leaf-on.jpg"
   },
   "43b76f2e-9097-817b-a367-da764cc1421c": {
    "repo": "mixamo-pixel-sprites-ko",
    "name": "믹사모 픽셀 스프라이트",
-   "featured": false,
+   "featured": true,
    "live": "https://sigco3111.github.io/mixamo-pixel-sprites-ko/",
    "type": "fork",
    "desc": "FBX·GLB 캐릭터를 브라우저에서 128px 8방향 픽셀 스프라이트로 변환하고 PNG·GLB·ZIP으로 내보내는 한국어 웹 도구.",
    "category": "웹앱",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "screenshot": "https://github.com/sigco3111/mixamo-pixel-sprites-ko/raw/HEAD/preview-sample-knight.png"
   },
   "43a76f2e-9097-8110-a765-eed6bc1db990": {
    "repo": "nightglass-afterstrike-ko",
@@ -6410,5 +6674,5 @@
    "date": "2026-08-27"
   }
  },
- "_gate_hash": "cfec7cb62cc8a7417bcc7ed23193853f21137b9c1a5e6d71a2b9fd8f955b4a7f"
+ "_gate_hash": "87683da236dca7c81aaecc5a2babc1b8b6d86a70a7b0addcb024e40549812748"
 }
