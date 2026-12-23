@@ -1,7 +1,150 @@
 {
- "synced_at": "2026-12-22T09:02:29.790Z",
+ "synced_at": "2026-12-23T09:02:25.142Z",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
+  "43f76f2e-9097-81ee-babe-ea5c4bb5ac66": {
+   "repo": "gary-vs-gravity-ko",
+   "name": "개리 대 중력",
+   "featured": true,
+   "live": "https://sigco3111.github.io/gary-vs-gravity-ko/",
+   "type": "fork",
+   "desc": "혀 하나로 116 m 협곡을 오르는 인턴 개구리의 3D 등반 게임.",
+   "category": "3D",
+   "date": "2026-12-23",
+   "screenshot": "https://github.com/sigco3111/gary-vs-gravity-ko/raw/HEAD/gary-ko-play.jpg"
+  },
+  "43f76f2e-9097-818a-b11a-cd45036000d5": {
+   "repo": "yeolhyeol-demolition",
+   "name": "열혈철거반",
+   "featured": true,
+   "live": "https://sigco3111.github.io/yeolhyeol-demolition/",
+   "type": "original",
+   "desc": "탑다운 철거 아케이드. 불도저로 벽면 구획을 파괴하고, 제한 시간과 경비 펄스를 피해 목표 건물을 철거합니다. 무작위 16개 배치, 3현장 승급, 20개 구역 계약과 연속 도전을 제공합니다.",
+   "category": "3D",
+   "date": "2026-12-23",
+   "screenshot": "https://github.com/sigco3111/yeolhyeol-demolition/raw/HEAD/screenshot-yard.jpg"
+  },
+  "43f76f2e-9097-81c0-b4ca-e086bd9c9c2a": {
+   "repo": "ride-around-sf",
+   "name": "샌프란시스코 라이딩",
+   "featured": true,
+   "live": "https://sigco3111.github.io/ride-around-sf/",
+   "type": "fork",
+   "desc": "실제 샌프란시스코를 전동 킥보드나 도보로 탐험하는 브라우저 3D 게임. 지도에서 출발점을 고르고 140개 이야기를 발견할 수 있다.",
+   "category": "3D",
+   "date": "2026-12-23",
+   "screenshot": "https://github.com/sigco3111/ride-around-sf/raw/HEAD/desktop-landing.png"
+  },
+  "43f76f2e-9097-8119-80a0-dc90b3f65cac": {
+   "repo": "GutterFunk",
+   "name": "거터 펑크",
+   "featured": true,
+   "live": "https://sigco3111.github.io/GutterFunk/",
+   "type": "fork",
+   "desc": "레인마다 다른 마찰과 장애물이 등장하는 브라우저 3D 볼링. 구역 전쟁, 도전 43개, 같은 화면에서 하는 2인 모드를 플레이할 수 있다.",
+   "category": "3D",
+   "date": "2026-12-23",
+   "screenshot": "https://github.com/sigco3111/GutterFunk/raw/HEAD/desktop-menu.png"
+  },
+  "43f76f2e-9097-81eb-baaa-d71e0d362bb7": {
+   "repo": "ember-wastes-v2",
+   "name": "잿불 황무지 2",
+   "featured": true,
+   "live": "https://sigco3111.github.io/ember-wastes-v2/",
+   "type": "fork",
+   "desc": "오크 또는 트롤로 붉은 협곡, 해안, 지하 광산을 탐험하는 3D 브라우저 액션 RPG의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-23",
+   "screenshot": "https://github.com/sigco3111/ember-wastes-v2/raw/HEAD/docs/screenshots/ko-quest-desktop.jpg"
+  },
+  "43f76f2e-9097-812d-be05-c297e4649107": {
+   "repo": "nothing-but-nand",
+   "name": "NAND만으로",
+   "featured": true,
+   "live": "https://sigco3111.github.io/nothing-but-nand/",
+   "type": "fork",
+   "desc": "NAND 게이트로 만든 8비트 컴퓨터에서 벽돌깨기와 스네이크를 실행하는 브라우저 회로 시뮬레이션. 게이트와 신호를 확대해 살펴보고, 고장을 내거나 NAND 진리표를 실험할 수 있는 한국어판입니다.",
+   "category": "3D",
+   "date": "2026-12-23",
+   "screenshot": "https://github.com/sigco3111/nothing-but-nand/raw/HEAD/nand-console-ko.jpg"
+  },
+  "43f76f2e-9097-8178-8769-f72371e135bd": {
+   "repo": "delhi-supersonic-ko",
+   "name": "델리 초음속",
+   "featured": true,
+   "live": "https://sigco3111.github.io/delhi-supersonic-ko/",
+   "type": "fork",
+   "desc": "인디라 간디 국제공항에서 이륙해 델리의 명소 위를 나는 3D 브라우저 비행 게임의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-23",
+   "screenshot": "https://github.com/sigco3111/delhi-supersonic-ko/raw/HEAD/pc-takeoff-hud.jpg"
+  },
+  "43e76f2e-9097-814f-b130-c437775558c7": {
+   "repo": "drawing-lap",
+   "name": "드로잉 랩",
+   "featured": true,
+   "live": "https://sigco3111.github.io/drawing-lap/",
+   "type": "fork",
+   "desc": "직접 그린 트랙을 3D 서킷으로 바꿔 달리는 Paper Prix의 비공식 한국어판. 원작 요청에 따라 이름과 로고를 바꿨습니다.",
+   "category": "3D",
+   "date": "2026-12-23",
+   "screenshot": "https://github.com/sigco3111/drawing-lap/raw/HEAD/pc-saltmarsh-3d.png"
+  },
+  "43e76f2e-9097-81b2-baad-c515ba3276e2": {
+   "repo": "they-gave-me-a-rocket",
+   "name": "로켓을 줬다",
+   "featured": true,
+   "live": "https://sigco3111.github.io/they-gave-me-a-rocket/",
+   "type": "fork",
+   "desc": "비 내리는 네온 도시의 1인칭 물리 샌드박스. 수배·체력·장전 HUD와 제작진·출처를 한글화한 비공식 포크.",
+   "category": "3D",
+   "date": "2026-12-23",
+   "screenshot": "https://github.com/sigco3111/they-gave-me-a-rocket/raw/HEAD/images/ko/hud-ko.jpg"
+  },
+  "43e76f2e-9097-81a4-ba9d-f34a8c979fdd": {
+   "repo": "dusk-ace",
+   "name": "더스크 에이스",
+   "featured": true,
+   "live": "https://sigco3111.github.io/dusk-ace/",
+   "type": "fork",
+   "desc": "노을 진 가을 산과 호수 위를 나는 3인칭 아케이드 공중전. MIT 기반 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-23",
+   "screenshot": "https://github.com/sigco3111/dusk-ace/raw/HEAD/screenshots/ko/flight-ko.jpg"
+  },
+  "43e76f2e-9097-8180-989a-e9df4cf91ed3": {
+   "repo": "rustwind-last-tide-ko",
+   "name": "러스트윈드: 마지막 조수",
+   "featured": true,
+   "live": "https://sigco3111.github.io/rustwind-last-tide-ko/",
+   "type": "fork",
+   "desc": "마른 해저에서 밀물을 피해 달리는 3D 오토바이 액션 게임.",
+   "category": "3D",
+   "date": "2026-12-23",
+   "screenshot": "https://github.com/sigco3111/rustwind-last-tide-ko/raw/HEAD/docs/pc-ride.jpg"
+  },
+  "43e76f2e-9097-81b2-a223-d8b3900a523b": {
+   "repo": "advent-of-slop-22-pocket-ecosystem-ko",
+   "name": "포켓 생태계",
+   "featured": true,
+   "live": "https://sigco3111.github.io/advent-of-slop-22-pocket-ecosystem-ko/",
+   "type": "fork",
+   "desc": "화성 돔의 대원 네 명이 500솔을 버티도록 산소·전력·식량을 관리하는 3D 시뮬레이션의 한국어판.",
+   "category": "3D",
+   "date": "2026-12-23",
+   "screenshot": "https://github.com/sigco3111/advent-of-slop-22-pocket-ecosystem-ko/raw/HEAD/docs/pc-hud.jpg"
+  },
+  "43e76f2e-9097-8198-9a8b-f8daf05312cd": {
+   "repo": "iron-tempest-ko",
+   "name": "아이언 템페스트",
+   "featured": true,
+   "live": "https://sigco3111.github.io/iron-tempest-ko/",
+   "type": "fork",
+   "desc": "35개 임무를 담은 3D 전차 전투 게임의 한국어판.",
+   "category": "3D",
+   "date": "2026-12-23",
+   "screenshot": "https://github.com/sigco3111/iron-tempest-ko/raw/HEAD/media/korean/desktop-battle.png"
+  },
   "43e76f2e-9097-81b9-951a-cb6be531e617": {
    "repo": "low-sun-flight-ko",
    "name": "로우 선: 제트 비행",
@@ -256,7 +399,7 @@
   "43d76f2e-9097-8111-951d-dd4fcfb19c1c": {
    "repo": "thinking-orbs-ko",
    "name": "싱킹 오브스",
-   "featured": true,
+   "featured": false,
    "live": "https://sigco3111.github.io/thinking-orbs-ko/",
    "type": "fork",
    "desc": "AI 상태를 보여 주는 점 애니메이션 9종의 한국어 데모",
@@ -6674,5 +6817,5 @@
    "date": "2026-08-27"
   }
  },
- "_gate_hash": "87683da236dca7c81aaecc5a2babc1b8b6d86a70a7b0addcb024e40549812748"
+ "_gate_hash": "2c2e2fb62d0562425a7846e80d41cf6bb4da1c76026f0d8bd821f260320ff125"
 }
