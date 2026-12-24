@@ -1,7 +1,62 @@
 {
- "synced_at": "2026-12-23T09:02:25.142Z",
+ "synced_at": "2026-12-24T09:02:12.956Z",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
+  "43f76f2e-9097-817e-a2cb-f5081a794247": {
+   "repo": "opus56-sonic-ko",
+   "name": "피핏: 스카이브레이크 해안",
+   "featured": true,
+   "live": "https://sigco3111.github.io/opus56-sonic-ko/",
+   "type": "fork",
+   "desc": "루프·나선·끊긴 다리를 달리는 고속 3D 레이싱 게임 PIPIT의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-24",
+   "screenshot": "https://github.com/sigco3111/opus56-sonic-ko/raw/HEAD/pipit-ko-pc.png"
+  },
+  "43f76f2e-9097-8111-84e7-e7b316ba8dd0": {
+   "repo": "cais-ko",
+   "name": "황새의 문 (CAIS) 한국어판",
+   "featured": true,
+   "live": "https://sigco3111.github.io/cais-ko/",
+   "type": "fork",
+   "desc": "포르투갈 알가르브의 가상 항구를 둘러보는 Canvas 2D 브라우저 게임의 비공식 한국어판.",
+   "category": "2D게임",
+   "date": "2026-12-24",
+   "screenshot": "https://github.com/sigco3111/cais-ko/raw/HEAD/preview-ko.png"
+  },
+  "43f76f2e-9097-813e-8f7c-dc2108e877d8": {
+   "repo": "pixel-fall",
+   "name": "픽셀 폴",
+   "featured": true,
+   "live": "https://sigco3111.github.io/pixel-fall/",
+   "type": "original",
+   "desc": "같은 색을 골라 쏘고 위 픽셀을 내려앉혀 그림을 복원하는 퍼즐. 공개판 v0.26.2, 215판·43구역. 오늘의 관측, 복원 갤러리, 기록 백업 및 오프라인 플레이.",
+   "category": "2D게임",
+   "date": "2026-12-24",
+   "screenshot": "https://github.com/sigco3111/pixel-fall/raw/HEAD/pixel-fall-pc.png"
+  },
+  "43f76f2e-9097-813a-a54a-d8bf8870c280": {
+   "repo": "mote",
+   "name": "모트",
+   "featured": true,
+   "live": "https://sigco3111.github.io/mote/",
+   "type": "fork",
+   "desc": "작은 행성을 걷고 날며 운석·화산·블랙홀을 만들고 시간을 되감는 3D 브라우저 게임의 한국어판.",
+   "category": "3D",
+   "date": "2026-12-24",
+   "screenshot": "https://github.com/sigco3111/mote/raw/HEAD/docs/impact.jpg"
+  },
+  "43f76f2e-9097-8131-9fd3-f35b2d4290a6": {
+   "repo": "alpine-descent",
+   "name": "알파인 디센트",
+   "featured": true,
+   "live": "https://sigco3111.github.io/alpine-descent/",
+   "type": "fork",
+   "desc": "스위스 알프스 8.1km 산길을 스케이트보드로 달리는 3D 브라우저 게임의 한국어판.",
+   "category": "3D",
+   "date": "2026-12-24",
+   "screenshot": "https://github.com/sigco3111/alpine-descent/raw/HEAD/docs/ko-play.jpg"
+  },
   "43f76f2e-9097-81ee-babe-ea5c4bb5ac66": {
    "repo": "gary-vs-gravity-ko",
    "name": "개리 대 중력",
@@ -6817,5 +6872,5 @@
    "date": "2026-08-27"
   }
  },
- "_gate_hash": "2c2e2fb62d0562425a7846e80d41cf6bb4da1c76026f0d8bd821f260320ff125"
+ "_gate_hash": "a3c9c0f545d83e179fc7a443400809e9690f9b4c861b1635163f22f0ca8e7cef"
 }
