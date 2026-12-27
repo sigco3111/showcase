@@ -1,7 +1,17 @@
 {
- "synced_at": "2026-12-24T09:02:12.956Z",
+ "synced_at": "2026-12-27T09:02:59.034Z",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
+  "44276f2e-9097-81cd-bdab-c55f06d25d01": {
+   "repo": "playcanvas-engine-ko",
+   "name": "플레이캔버스 엔진 한국어판",
+   "featured": false,
+   "live": "https://sigco3111.github.io/playcanvas-engine-ko/",
+   "type": "fork",
+   "desc": "웹 게임과 3D 시각화에 쓰이는 PlayCanvas 엔진의 비공식 한국어판. 예제 갤러리 UI·예제 설명과 엔진·재사용 스크립트 API 레퍼런스를 한국어로 제공한다. API 이름과 원작자 표기는 유지했다.",
+   "category": "3D",
+   "date": "2026-12-26"
+  },
   "43f76f2e-9097-817e-a2cb-f5081a794247": {
    "repo": "opus56-sonic-ko",
    "name": "피핏: 스카이브레이크 해안",
@@ -6872,5 +6882,5 @@
    "date": "2026-08-27"
   }
  },
- "_gate_hash": "a3c9c0f545d83e179fc7a443400809e9690f9b4c861b1635163f22f0ca8e7cef"
+ "_gate_hash": "5be3095759dfa1946913225a010ec92d9f67320d0a528d56158712d26c516dc0"
 }
