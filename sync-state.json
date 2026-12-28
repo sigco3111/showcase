@@ -1,16 +1,247 @@
 {
- "synced_at": "2026-12-27T09:02:59.034Z",
+ "synced_at": "2026-12-28T09:04:42.089Z",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
+  "44476f2e-9097-81dc-8609-dd2bc684fc92": {
+   "repo": "null-divinity-ko",
+   "name": "널//디비니티",
+   "featured": true,
+   "live": "https://sigco3111.github.io/null-divinity-ko/",
+   "type": "fork",
+   "desc": "부서진 다이슨 구체와 세 시대를 오가는 1인칭 우주 비행 게임의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-28",
+   "screenshot": "https://github.com/sigco3111/null-divinity-ko/raw/HEAD/media/ko-play.jpg"
+  },
+  "44476f2e-9097-81f1-a389-c3d1143ff104": {
+   "repo": "motion-lab-ko",
+   "name": "모션 랩 (Motion Lab)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/motion-lab-ko/",
+   "type": "fork",
+   "desc": "AI 영상과 3D 리그를 나란히 놓고 비교하는 도구. 동작 40개·캐릭터 11명·GLB 내보내기, UI 전체 한국어판.",
+   "category": "3D",
+   "date": "2026-12-28",
+   "screenshot": "https://github.com/sigco3111/motion-lab-ko/raw/HEAD/docs/04-3d.png"
+  },
+  "44476f2e-9097-816c-80b6-fd81b4e428be": {
+   "repo": "every-color-overboard",
+   "name": "물 위의 모든 색",
+   "featured": true,
+   "live": "https://sigco3111.github.io/every-color-overboard/docs/play/",
+   "type": "fork",
+   "desc": "물 위에 잉크를 떨어뜨려 마블 판화를 만들고, 하얗게 바랜 운하 도시의 벽과 배와 사람을 꾸미는 증분형 게임의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-28",
+   "screenshot": "https://github.com/sigco3111/every-color-overboard/raw/HEAD/screenshots/1-start.jpg"
+  },
+  "44476f2e-9097-8172-b82d-dce62bc75917": {
+   "repo": "escuadron-de-juguete",
+   "name": "장난감 소대",
+   "featured": true,
+   "live": "https://sigco3111.github.io/escuadron-de-juguete/",
+   "type": "fork",
+   "desc": "탁자·부엌·밤의 방을 무대로 장난감 동물 네 마리가 태엽 양철 로봇과 싸우는 3D 액션 게임의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-28",
+   "screenshot": "https://github.com/sigco3111/escuadron-de-juguete/raw/HEAD/screenshots/2-table.jpg"
+  },
+  "44476f2e-9097-81df-a6b4-dd12b21266b1": {
+   "repo": "yeouido-outbreak",
+   "name": "골든타임: 대피 지휘",
+   "featured": true,
+   "live": "https://sigco3111.github.io/yeouido-outbreak/",
+   "type": "original",
+   "desc": "실제 지도 위에서 시민을 집결지로 대피시키며 감염 무리를 막는 좀비 대응 전략 게임. 여의도부터 인천 개항장까지 10개 지역 100편의 작전과 무한 방어를 플레이할 수 있다. 작전마다 집결지 교대, 통행 통제, 변이 개체 같은 규칙이 달라진다.",
+   "category": "2D게임",
+   "date": "2026-12-28",
+   "screenshot": "https://github.com/sigco3111/yeouido-outbreak/raw/HEAD/docs/shot-live.png"
+  },
+  "44476f2e-9097-81ad-8e6a-e3a4a0b5afe5": {
+   "repo": "dungeonlord-ko",
+   "name": "던전 로드",
+   "featured": true,
+   "live": "https://sigco3111.github.io/dungeonlord-ko/",
+   "type": "fork",
+   "desc": "던전 키퍼 계열의 던전 경영·타워 디펜스 게임의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-28",
+   "screenshot": "https://github.com/sigco3111/dungeonlord-ko/raw/HEAD/dungeonlord-ko-pc.png"
+  },
+  "44476f2e-9097-81e7-b2ee-dea2ac357ac9": {
+   "repo": "bannerbreak-ko",
+   "name": "배너브레이크",
+   "featured": true,
+   "live": "https://sigco3111.github.io/bannerbreak-ko/",
+   "type": "fork",
+   "desc": "먹으로 그린 두루마리 세계에서 전사 하나로 밀려오는 적을 막는 액션 게임의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-28",
+   "screenshot": "https://github.com/sigco3111/bannerbreak-ko/raw/HEAD/bannerbreak-ko-play.png"
+  },
+  "44476f2e-9097-8113-9fd3-fd31a8a59e06": {
+   "repo": "ayubihs-magic-ko",
+   "name": "아유비즈 매직",
+   "featured": true,
+   "live": "https://sigco3111.github.io/ayubihs-magic-ko/",
+   "type": "fork",
+   "desc": "마법을 조합해 탑을 무너뜨리는 액션 게임의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-28",
+   "screenshot": "https://github.com/sigco3111/ayubihs-magic-ko/raw/HEAD/ayubihs-magic-ko-pc.png"
+  },
+  "44476f2e-9097-811f-b150-e0e69f6b9189": {
+   "repo": "opus56-cypress-spire-ko",
+   "name": "구름 오르는 잣나무 한국어판 (ammosu/opus56-cypress-spire)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/opus56-cypress-spire-ko/",
+   "type": "fork",
+   "desc": "천년 잣나무 숲과 흰 궤도 엘리베이터 탑 사이를 갈고리로 오르는 게임의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-28",
+   "screenshot": "https://github.com/sigco3111/opus56-cypress-spire-ko/raw/HEAD/cypress-spire-ko-title.png"
+  },
+  "44476f2e-9097-81f1-9f0f-cfb09f9eacd2": {
+   "repo": "sauga-mile-ko",
+   "name": "사우가 마일",
+   "featured": true,
+   "live": "https://sigco3111.github.io/sauga-mile-ko/",
+   "type": "fork",
+   "desc": "미시소가 번햄소프 가도의 1마일 구간을 달리는 3D 스트리트 레이싱 게임의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-28",
+   "screenshot": "https://github.com/sigco3111/sauga-mile-ko/raw/HEAD/sauga-mile-ko-title-screen.png"
+  },
+  "44476f2e-9097-811b-80f7-e63f863f32f8": {
+   "repo": "fuji-drift",
+   "name": "후지 드리프트 드리프트 레이싱 한국어판 (diffusionstudio/fuji-drift)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/fuji-drift/",
+   "type": "fork",
+   "desc": "후지산 기슭 흙길 서킷을 스카이라인 GT-R로 달리는 드리프트 게임의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-28",
+   "screenshot": "https://github.com/sigco3111/fuji-drift/raw/HEAD/screenshots/drive.png"
+  },
+  "44476f2e-9097-81e2-a942-ca447b40a23d": {
+   "repo": "opus56-paddy-season",
+   "name": "절기 논과 100미터 기계",
+   "featured": true,
+   "live": "https://sigco3111.github.io/opus56-paddy-season/",
+   "type": "fork",
+   "desc": "대만의 논에서 계절의 경계를 밀어 거대 기계를 넘어뜨리는 three.js 게임의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-28",
+   "screenshot": "https://github.com/sigco3111/opus56-paddy-season/raw/HEAD/screenshots/02-play.jpg"
+  },
+  "44476f2e-9097-8147-9f7d-defa4bed49d1": {
+   "repo": "eraser-fight-play",
+   "name": "지우개 싸움 한국어판",
+   "featured": true,
+   "live": "https://sigco3111.github.io/eraser-fight-play/",
+   "type": "fork",
+   "desc": "교실 책상 위에서 지우개를 튕겨 친구 지우개를 뒤집는 3D 대결 게임의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-28",
+   "screenshot": "https://github.com/sigco3111/eraser-fight-play/raw/HEAD/screenshots/02-aim.png"
+  },
+  "44476f2e-9097-8112-9660-dafeb7d9d600": {
+   "repo": "goli-play",
+   "name": "골리 구슬놀이",
+   "featured": true,
+   "live": "https://sigco3111.github.io/goli-play/",
+   "type": "fork",
+   "desc": "아래층 흙바닥에서 구슬을 튕겨 겨루는 3D 구슬놀이의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-28",
+   "screenshot": "https://github.com/sigco3111/goli-play/raw/HEAD/docs/shot-play-desktop.png"
+  },
+  "44476f2e-9097-81c3-b2be-d89107cf0e26": {
+   "repo": "final-lap",
+   "name": "파이널 랩 F1 심 레이싱 한국어판 (huypham85/final-lap)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/final-lap/",
+   "type": "fork",
+   "desc": "하노이 서킷과 2026 F1 캘린더 24개 서킷을 달리는 브라우저 심 레이싱의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-28",
+   "screenshot": "https://github.com/sigco3111/final-lap/raw/HEAD/docs/ko-race.jpg"
+  },
+  "44476f2e-9097-8111-b7be-cf6fa5364a77": {
+   "repo": "photographymaster",
+   "name": "Photography Master",
+   "featured": true,
+   "live": "https://sigco3111.github.io/photographymaster/",
+   "type": "fork",
+   "desc": "사진을 배우는 3D 브라우저 게임의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-28",
+   "screenshot": "https://github.com/sigco3111/photographymaster/raw/HEAD/docs/screenshots/hud.png"
+  },
+  "44476f2e-9097-813e-8c47-ebfc98037754": {
+   "repo": "castle-above-the-clouds",
+   "name": "Castle Above the Clouds 성 건설 게임 한국어판 (KiaraMarku/castle-above-the-clouds)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/castle-above-the-clouds/",
+   "type": "fork",
+   "desc": "구름 위 성을 짓는 게임의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-28",
+   "screenshot": "https://github.com/sigco3111/castle-above-the-clouds/raw/HEAD/preview.jpg"
+  },
+  "44476f2e-9097-8196-969a-f7edd69f6bb4": {
+   "repo": "solzero",
+   "name": "SOLZERO 화성 RTS 한국어판 (MXFFLD/solzero)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/solzero/",
+   "type": "fork",
+   "desc": "화성 실시간 전략 게임의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-28",
+   "screenshot": "https://github.com/sigco3111/solzero/raw/HEAD/screenshot-ko.png"
+  },
+  "44476f2e-9097-81aa-a855-d49901fa6656": {
+   "repo": "fourteen-degrees",
+   "name": "Fourteen Degrees",
+   "featured": true,
+   "live": "https://sigco3111.github.io/fourteen-degrees/",
+   "type": "fork",
+   "desc": "젖은 도로와 낮은 해, 열두 가지 렌더링 기법을 갖춘 브라우저 거리 레이서의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-28",
+   "screenshot": "https://github.com/sigco3111/fourteen-degrees/raw/HEAD/docs/race.jpg"
+  },
+  "44476f2e-9097-8107-af84-cd1eaed173f1": {
+   "repo": "store-shift-tycoon",
+   "name": "스토어 시프트 타이쿤",
+   "featured": true,
+   "live": "https://sigco3111.github.io/store-shift-tycoon/",
+   "type": "fork",
+   "desc": "아이소메트릭 슈퍼마켓 근무 관리 시뮬레이터의 비공식 한국어판.",
+   "category": "2D게임",
+   "date": "2026-12-28",
+   "screenshot": "https://github.com/sigco3111/store-shift-tycoon/raw/HEAD/docs/screenshots/02-game.png"
+  },
+  "44376f2e-9097-81ea-a6eb-e84fe8c524b6": {
+   "repo": "three.js-ko",
+   "name": "three.js 한국어판",
+   "featured": true,
+   "live": "https://sigco3111.github.io/three.js-ko/",
+   "type": "fork",
+   "desc": "브라우저 3D 라이브러리 three.js의 비공식 한국어판. API 레퍼런스·매뉴얼·예제·에디터·TSL 가이드를 한국어로 제공.",
+   "category": "3D",
+   "date": "2026-12-28"
+  },
   "44276f2e-9097-81cd-bdab-c55f06d25d01": {
    "repo": "playcanvas-engine-ko",
    "name": "플레이캔버스 엔진 한국어판",
-   "featured": false,
+   "featured": true,
    "live": "https://sigco3111.github.io/playcanvas-engine-ko/",
    "type": "fork",
-   "desc": "웹 게임과 3D 시각화에 쓰이는 PlayCanvas 엔진의 비공식 한국어판. 예제 갤러리 UI·예제 설명과 엔진·재사용 스크립트 API 레퍼런스를 한국어로 제공한다. API 이름과 원작자 표기는 유지했다.",
+   "desc": "웹 게임과 3D 시각화에 쓰이는 PlayCanvas 엔진의 비공식 한국어판.",
    "category": "3D",
-   "date": "2026-12-26"
+   "date": "2026-12-28",
+   "screenshot": "https://github.com/sigco3111/playcanvas-engine-ko/raw/HEAD/ko/screenshots/hello-world-pc.png"
   },
   "43f76f2e-9097-817e-a2cb-f5081a794247": {
    "repo": "opus56-sonic-ko",
@@ -6882,5 +7113,5 @@
    "date": "2026-08-27"
   }
  },
- "_gate_hash": "5be3095759dfa1946913225a010ec92d9f67320d0a528d56158712d26c516dc0"
+ "_gate_hash": "065ff88ce038beb354bbee891ed5f75aafaa3d44e3057ca769bbc3ab2aad17c0"
 }
