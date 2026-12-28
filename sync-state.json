@@ -230,7 +230,8 @@
    "type": "fork",
    "desc": "브라우저 3D 라이브러리 three.js의 비공식 한국어판. API 레퍼런스·매뉴얼·예제·에디터·TSL 가이드를 한국어로 제공.",
    "category": "3D",
-   "date": "2026-12-28"
+   "date": "2026-12-28",
+   "screenshot": "https://sigco3111.github.io/three.js-ko/files/ko/readme/landing.png"
   },
   "44276f2e-9097-81cd-bdab-c55f06d25d01": {
    "repo": "playcanvas-engine-ko",
