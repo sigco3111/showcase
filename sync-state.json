@@ -1,7 +1,40 @@
 {
- "synced_at": "2026-12-28T09:04:42.089Z",
+ "synced_at": "2026-12-29T09:03:15.776Z",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
+  "44476f2e-9097-8143-8280-e5876838f457": {
+   "repo": "claymation",
+   "name": "클레이메이션",
+   "featured": true,
+   "live": "https://sigco3111.github.io/claymation/",
+   "type": "fork",
+   "desc": "three.js용 점토 스톱모션 킷 claymation의 한국어판. 그린 것이 점토 생물이 되어 연못·언덕·글자·종이 위에서 12fps 스톱모션 필름이 되고, 코딩 에이전트가 장면 설명만으로 MP4까지 렌더한다. 사이트·필름 페이지·플레이그라운드·미니 게임·README를 전부 한국어로",
+   "category": "3D",
+   "date": "2026-12-29",
+   "screenshot": "https://github.com/sigco3111/claymation/raw/HEAD/docs/shots/showcase.png"
+  },
+  "44476f2e-9097-8180-9f2e-f63eaca6d8f3": {
+   "repo": "gully-six",
+   "name": "골목 크리켓",
+   "featured": true,
+   "live": "https://sigco3111.github.io/gully-six/",
+   "type": "fork",
+   "desc": "인도 뭄바이 골목길 3D 거리 크리켓 GULLY SIX의 비주얼 업그레이드·한국어판.",
+   "category": "3D",
+   "date": "2026-12-29",
+   "screenshot": "https://github.com/sigco3111/gully-six/raw/HEAD/docs/screenshots/03-ball.jpg"
+  },
+  "44476f2e-9097-81ab-a7f9-f0004cfec2ed": {
+   "repo": "paintfield",
+   "name": "페인트필드",
+   "featured": true,
+   "live": "https://sigco3111.github.io/paintfield/",
+   "type": "fork",
+   "desc": "WebGPU로 직접 작성한 엔진 위에서 즐기는 1인칭 페인트볼 경기의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-29",
+   "screenshot": "https://github.com/sigco3111/paintfield/raw/HEAD/media/before-after.jpg"
+  },
   "44476f2e-9097-81dc-8609-dd2bc684fc92": {
    "repo": "null-divinity-ko",
    "name": "널//디비니티",
@@ -7114,5 +7147,5 @@
    "date": "2026-08-27"
   }
  },
- "_gate_hash": "065ff88ce038beb354bbee891ed5f75aafaa3d44e3057ca769bbc3ab2aad17c0"
+ "_gate_hash": "3e82d82f4ffcf9a9baea1a93d0037af92d07958b459cc15ba1ab1038d954adc7"
 }
