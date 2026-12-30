@@ -1,16 +1,160 @@
 {
- "synced_at": "2026-12-30T09:02:45.456Z",
+ "synced_at": "2026-12-30T22:49:23.985Z",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
+  "44676f2e-9097-812c-8b07-df41237d7cee": {
+   "repo": "breadandbolts",
+   "name": "빵과 볼트",
+   "featured": false,
+   "live": "https://sigco3111.github.io/breadandbolts/",
+   "type": "fork",
+   "desc": "로마 병사가 되어 아르발레스트로 소금 대상단을 지키는 three.js 1인칭 디펜스 슈터. 메뉴·설정·스토리 5곳·웨이브 안내·전투 알림까지 전체 번역, 한글 폰트(Pretendard) 적용. TypeScript·Three.js·WebGL2 (원작 krasun/breadandbolts의",
+   "category": "3D",
+   "date": "2026-12-31",
+   "screenshot": "https://github.com/sigco3111/breadandbolts/raw/HEAD/docs/img/build.png"
+  },
+  "44676f2e-9097-81a4-879a-f04bb26fca30": {
+   "repo": "lemon-bay",
+   "name": "레몬 베이",
+   "featured": false,
+   "live": "https://sigco3111.github.io/lemon-bay/",
+   "type": "fork",
+   "desc": "가판대 하나로 시작해 마을을 키우는 브라우저 아이들 경영 게임. 가게 배치와 특전 조합이 수익을 바꾸고, 러시 아워 미니게임 7종이 들어 있다.JavaScript·Three.js·WebGL2 (원작 Govind-S-B의 비공식 한국어판)",
+   "category": "3D",
+   "date": "2026-12-31",
+   "screenshot": "https://github.com/sigco3111/lemon-bay/raw/HEAD/docs/screenshots/village.png"
+  },
+  "44676f2e-9097-8101-b040-c592d49c2ae9": {
+   "repo": "jima-source",
+   "name": "지마",
+   "featured": true,
+   "live": "https://sigco3111.github.io/jima-source/",
+   "type": "fork",
+   "desc": "거대한 게 모모의 등에 올려진 집을 타고 섬을 누비며 사진을 찍고 집으로 가는 길을 찾는 1인칭 어드벤처.TypeScript·Three.js·WebGL2 (원작 itchson JIMA의 비공식 한국어판)",
+   "category": "3D",
+   "date": "2026-12-31",
+   "screenshot": "https://github.com/sigco3111/jima-source/raw/HEAD/docs/images/haven-lane.webp"
+  },
+  "44676f2e-9097-8103-9b67-cbcee61429fb": {
+   "repo": "effective-brick-ko",
+   "name": "이펙티브 브릭",
+   "featured": true,
+   "live": "https://sigco3111.github.io/effective-brick-ko/",
+   "type": "fork",
+   "desc": "(도시건설) · 카드 열 장으로 도시를 짓고 그 거리를 직접 걷는 메리디안 베이 JavaScript·WebGL 단일 HTML",
+   "category": "3D",
+   "date": "2026-12-31",
+   "screenshot": "https://github.com/sigco3111/effective-brick-ko/raw/HEAD/docs/screenshots/swipe.png"
+  },
+  "44676f2e-9097-818e-86ef-fc8817038058": {
+   "repo": "Open-Court",
+   "name": "오픈 코트",
+   "featured": true,
+   "live": "https://sigco3111.github.io/Open-Court/",
+   "type": "fork",
+   "desc": "브라우저 5대5 농구 게임의 비공식 한국어판. 화면 문구 2,999줄 전체 번역, 한글 폰트 적용.",
+   "category": "3D",
+   "date": "2026-12-31",
+   "screenshot": "https://github.com/sigco3111/Open-Court/raw/HEAD/docs/screenshots-ko/game.png"
+  },
+  "44676f2e-9097-819b-b559-e0bf4e6b25ba": {
+   "repo": "oslosnowglobe",
+   "name": "오슬로, 스노우 글로브",
+   "featured": true,
+   "live": "https://sigco3111.github.io/oslosnowglobe/",
+   "type": "fork",
+   "desc": "유리 구슬 속 미니어처 오슬로를 직접 둘러보는 인터랙티브 3D 장면(원작 burconsult/oslosnowglobe).",
+   "category": "3D",
+   "date": "2026-12-31",
+   "screenshot": "https://github.com/sigco3111/oslosnowglobe/raw/HEAD/docs/screenshot-night.png"
+  },
+  "44676f2e-9097-8191-879e-d227511a8bbc": {
+   "repo": "nine-lives-fm",
+   "name": "투나의 분노 (Wrath of Tuna)",
+   "featured": true,
+   "live": "https://sigco3111.github.io/nine-lives-fm/",
+   "type": "fork",
+   "desc": "신들이 빼앗은 햇살을 되찾으러 신들의 산까지 걸어 올라가는 고양이 투나의 탑다운 액션 RPG(원작 Wrath of Tuna, 영어).",
+   "category": "2D게임",
+   "date": "2026-12-31",
+   "screenshot": "https://github.com/sigco3111/nine-lives-fm/raw/HEAD/docs/ko-play.png"
+  },
   "44676f2e-9097-8164-9fe2-c866c400e2f0": {
    "repo": "dustline",
    "name": "더스트라인 (Dustline)",
-   "featured": false,
+   "featured": true,
    "live": "https://sigco3111.github.io/dustline/",
    "type": "original",
-   "desc": "🎮 (3D) 아이소메트릭 쿼터뷰 현대전 RTS. 맵 1개, 한 판 8~10분, 아군 81 대 적 81. 병종 5종 순환 상성(전차>기관총>소총>대전차>전차), 엄폐 3등급·사선 차단, 거점 A·B·C 점령으로 초당 보급을 늘려 점수 1400 선취. 분대 위임(F)·전체 위임(G)으로",
+   "desc": "아이소메트릭 쿼터뷰 현대전 RTS. 맵 1개, 한 판 8~10분, 아군 81 대 적 81. 병종 5종 순환 상성(전차>기관총>소총>대전차>전차), 엄폐 3등급·사선 차단, 거점 A·B·C 점령으로 초당 보급을 늘려 점수 1400 선취.",
    "category": "3D",
-   "date": "2026-12-29"
+   "date": "2026-12-31",
+   "screenshot": "https://github.com/sigco3111/dustline/raw/HEAD/docs/screenshots/gameplay.jpg"
+  },
+  "44676f2e-9097-8163-8a1a-d5fc65a28e95": {
+   "repo": "dev-studio",
+   "name": "데브 스튜디오",
+   "featured": true,
+   "live": "https://sigco3111.github.io/dev-studio/",
+   "type": "original",
+   "desc": "3D 사무실에서 직원을 굴려 게임을 만드는 카이로소프트풍 스튜디오 경영 시뮬레이션.",
+   "category": "3D",
+   "date": "2026-12-31",
+   "screenshot": "https://github.com/sigco3111/dev-studio/raw/HEAD/assets/shot-pc.png"
+  },
+  "44576f2e-9097-8196-9ffe-ca721ee137bf": {
+   "repo": "TheLongSilence",
+   "name": "더 롱 사일런스",
+   "featured": true,
+   "live": "https://sigco3111.github.io/TheLongSilence/",
+   "type": "fork",
+   "desc": "침묵에 잠긴 900개 항성계를 조사선 펠 시커로 도색하고 행성에 착륙해 걸어다니는 절차 생성 우주 탐사 게임의 한국어판 (원본: achimala/TheLongSilence, MIT)",
+   "category": "3D",
+   "date": "2026-12-29",
+   "screenshot": "https://github.com/sigco3111/TheLongSilence/raw/HEAD/docs/screenshots/03-surface.png"
+  },
+  "44576f2e-9097-810f-966e-fb788ba35b49": {
+   "repo": "perigee-ko",
+   "name": "페리지",
+   "featured": true,
+   "live": "https://sigco3111.github.io/perigee-ko/",
+   "type": "fork",
+   "desc": "달이 되어 조수로 길을 열고, 등불지기 에바를 일곱 살부터 여든한 살까지 따라가는 13장 조수 퍼즐 어드벤처의 한국어판.",
+   "category": "3D",
+   "date": "2026-12-29",
+   "screenshot": "https://github.com/sigco3111/perigee-ko/raw/HEAD/docs/shots/play.png"
+  },
+  "44576f2e-9097-81aa-816f-dec601a6969e": {
+   "repo": "nyktomachia",
+   "name": "니크토마키아",
+   "featured": true,
+   "live": "https://sigco3111.github.io/nyktomachia/",
+   "type": "fork",
+   "desc": "외계 침공을 맞은 그리스 섬에서 배달원 부부가 싸우는 오픈월드 액션 게임의 한국어판.",
+   "category": "3D",
+   "date": "2026-12-29",
+   "screenshot": "https://github.com/sigco3111/nyktomachia/raw/HEAD/docs/ko/gameplay.png"
+  },
+  "44576f2e-9097-815f-a78e-eb7ed8fa2307": {
+   "repo": "Moon-Colony",
+   "name": "문 콜로니",
+   "featured": true,
+   "live": "https://sigco3111.github.io/Moon-Colony/",
+   "type": "fork",
+   "desc": "t9t9의 달 기지 건설 관찰 시뮬레이션",
+   "category": "3D",
+   "date": "2026-12-29",
+   "screenshot": "https://github.com/sigco3111/Moon-Colony/raw/HEAD/media/03-habitat.jpg"
+  },
+  "44576f2e-9097-81d6-acde-d6ee2cc8199a": {
+   "repo": "rift-downhill",
+   "name": "리프트 다운힐",
+   "featured": true,
+   "live": "https://sigco3111.github.io/rift-downhill/",
+   "type": "fork",
+   "desc": "WebGPU 엔진으로 만든 다운힐 산악자전거 레이싱 게임의 한국어판.",
+   "category": "3D",
+   "date": "2026-12-29",
+   "screenshot": "https://github.com/sigco3111/rift-downhill/raw/HEAD/docs/screenshots/high-pines.jpg"
   },
   "44476f2e-9097-8143-8280-e5876838f457": {
    "repo": "claymation",
@@ -353,6 +497,17 @@
    "date": "2026-12-23",
    "screenshot": "https://github.com/sigco3111/gary-vs-gravity-ko/raw/HEAD/gary-ko-play.jpg"
   },
+  "43f76f2e-9097-8141-a71f-e7ee6336ee3d": {
+   "repo": "endless-winter-ko",
+   "name": "끝없는 겨울",
+   "featured": true,
+   "live": "https://sigco3111.github.io/endless-winter-ko/",
+   "type": "fork",
+   "desc": "끝없이 생성되는 설산을 스노보드나 스키로 내려가며 트릭을 조합하고 눈사태·스노모빌·빅풋을 피하는 WebGL2 게임. poro/endless-winter의 비공식 한국어판.",
+   "category": "3D",
+   "date": "2026-12-23",
+   "screenshot": "https://github.com/sigco3111/endless-winter-ko/raw/HEAD/endless-winter-desktop-ride.png"
+  },
   "43f76f2e-9097-818a-b11a-cd45036000d5": {
    "repo": "yeolhyeol-demolition",
    "name": "열혈철거반",
@@ -430,6 +585,17 @@
    "date": "2026-12-23",
    "screenshot": "https://github.com/sigco3111/drawing-lap/raw/HEAD/pc-saltmarsh-3d.png"
   },
+  "43e76f2e-9097-81af-8ddc-e53403b937a0": {
+   "repo": "covada-ko",
+   "name": "코바다",
+   "featured": true,
+   "live": "https://sigco3111.github.io/covada-ko/",
+   "type": "fork",
+   "desc": "알을 부화시키고 야수를 돌보며 요브레가트강에서 몬세라트까지 여행하는 창작 RPG의 비공식 한국어판.",
+   "category": "2D게임",
+   "date": "2026-12-23",
+   "screenshot": "https://github.com/sigco3111/covada-ko/raw/HEAD/docs/ko/covada-battle.png"
+  },
   "43e76f2e-9097-81b2-baad-c515ba3276e2": {
    "repo": "they-gave-me-a-rocket",
    "name": "로켓을 줬다",
@@ -473,6 +639,17 @@
    "category": "3D",
    "date": "2026-12-23",
    "screenshot": "https://github.com/sigco3111/advent-of-slop-22-pocket-ecosystem-ko/raw/HEAD/docs/pc-hud.jpg"
+  },
+  "43e76f2e-9097-8125-938c-c6121cd67d66": {
+   "repo": "bhatiyali-ko",
+   "name": "바티얄리",
+   "featured": true,
+   "live": "https://sigco3111.github.io/bhatiyali-ko/",
+   "type": "fork",
+   "desc": "수면을 그어 물길을 바꾸고 등불배를 문양이 맞는 선착장으로 보내는 벵골 자수풍 퍼즐 게임의 비공식 한국어판.",
+   "category": "2D게임",
+   "date": "2026-12-23",
+   "screenshot": "https://github.com/sigco3111/bhatiyali-ko/raw/HEAD/docs/ko/river.png"
   },
   "43e76f2e-9097-8198-9a8b-f8daf05312cd": {
    "repo": "iron-tempest-ko",
@@ -7157,5 +7334,5 @@
    "date": "2026-08-27"
   }
  },
- "_gate_hash": "8d6edb96c24278d24095101d3bf98a3435fb10a0b013aa5d14e9deb4d5ebc10a"
+ "_gate_hash": "a2eb1d71bf465d07c5bf14bb033211d884b965ff332603dd21e248fada71b47b"
 }
