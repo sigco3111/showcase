@@ -1,14 +1,47 @@
 {
- "synced_at": "2026-12-30T22:49:23.985Z",
+ "synced_at": "2026-12-31T02:42:14.952Z",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
+  "44676f2e-9097-81aa-9245-e7a9895e0de8": {
+   "repo": "shelter-ko",
+   "name": "쉘터 — 화성 콜로니 건설",
+   "featured": true,
+   "live": "https://sigco3111.github.io/shelter-ko/",
+   "type": "fork",
+   "desc": "화성에 콜로니를 세우는 3D 전략 경영 게임의 비공식 한국어판 (원작: ronaldrpruitt/shelter)",
+   "category": "3D",
+   "date": "2026-12-31",
+   "screenshot": "https://github.com/sigco3111/shelter-ko/raw/HEAD/docs/images/ko-colony.jpg"
+  },
+  "44676f2e-9097-8198-a0bf-c03583322c0f": {
+   "repo": "god-save-the-phone-ko",
+   "name": "갓 세이브 더 폰",
+   "featured": true,
+   "live": "https://sigco3111.github.io/god-save-the-phone-ko/",
+   "type": "fork",
+   "desc": "런던 소호를 자전거로 달리며 휴대폰을 훔치고 시티 패트롤을 따돌리는 3D 게임. jcobjai/god-save-the-phone의 비공식 한국어판",
+   "category": "3D",
+   "date": "2026-12-31",
+   "screenshot": "https://github.com/sigco3111/god-save-the-phone-ko/raw/HEAD/docs/pictures/ko-play.png"
+  },
+  "44676f2e-9097-81b8-b32f-d4b6e2f23390": {
+   "repo": "Ashen-Night",
+   "name": "잿빛 밤",
+   "featured": true,
+   "live": "https://sigco3111.github.io/Ashen-Night/play/ashen-night.html",
+   "type": "fork",
+   "desc": "밤마다 땅에서 올라오는 기계 무리를 궤도 폭격으로 막는 1인칭 기갑 슈터. (원작 s1974565/Ashen-Night의 비공식 한국어 고도화판)",
+   "category": "3D",
+   "date": "2026-12-31",
+   "screenshot": "https://github.com/sigco3111/Ashen-Night/raw/HEAD/docs/screenshots/05-cockpit.png"
+  },
   "44676f2e-9097-812c-8b07-df41237d7cee": {
    "repo": "breadandbolts",
    "name": "빵과 볼트",
-   "featured": false,
+   "featured": true,
    "live": "https://sigco3111.github.io/breadandbolts/",
    "type": "fork",
-   "desc": "로마 병사가 되어 아르발레스트로 소금 대상단을 지키는 three.js 1인칭 디펜스 슈터. 메뉴·설정·스토리 5곳·웨이브 안내·전투 알림까지 전체 번역, 한글 폰트(Pretendard) 적용. TypeScript·Three.js·WebGL2 (원작 krasun/breadandbolts의",
+   "desc": "로마 병사가 되어 아르발레스트로 소금 대상단을 지키는 three.js 1인칭 디펜스 슈터. TypeScript·Three.js·WebGL2 (원작 krasun/breadandbolts의 비공식 한국어판)",
    "category": "3D",
    "date": "2026-12-31",
    "screenshot": "https://github.com/sigco3111/breadandbolts/raw/HEAD/docs/img/build.png"
@@ -16,7 +49,7 @@
   "44676f2e-9097-81a4-879a-f04bb26fca30": {
    "repo": "lemon-bay",
    "name": "레몬 베이",
-   "featured": false,
+   "featured": true,
    "live": "https://sigco3111.github.io/lemon-bay/",
    "type": "fork",
    "desc": "가판대 하나로 시작해 마을을 키우는 브라우저 아이들 경영 게임. 가게 배치와 특전 조합이 수익을 바꾸고, 러시 아워 미니게임 7종이 들어 있다.JavaScript·Three.js·WebGL2 (원작 Govind-S-B의 비공식 한국어판)",
@@ -81,8 +114,8 @@
   },
   "44676f2e-9097-8164-9fe2-c866c400e2f0": {
    "repo": "dustline",
-   "name": "더스트라인 (Dustline)",
-   "featured": true,
+   "name": "더스트라인",
+   "featured": false,
    "live": "https://sigco3111.github.io/dustline/",
    "type": "original",
    "desc": "아이소메트릭 쿼터뷰 현대전 RTS. 맵 1개, 한 판 8~10분, 아군 81 대 적 81. 병종 5종 순환 상성(전차>기관총>소총>대전차>전차), 엄폐 3등급·사선 차단, 거점 A·B·C 점령으로 초당 보급을 늘려 점수 1400 선취.",
@@ -7334,5 +7367,5 @@
    "date": "2026-08-27"
   }
  },
- "_gate_hash": "a2eb1d71bf465d07c5bf14bb033211d884b965ff332603dd21e248fada71b47b"
+ "_gate_hash": "b111caf58e325423f85ee5c0fe3d1388bdf116b4b9e6c5befaebc8322f702852"
 }
