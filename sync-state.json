@@ -1,7 +1,18 @@
 {
- "synced_at": "2026-12-31T02:42:14.952Z",
+ "synced_at": "2026-12-31T09:01:32.736Z",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
+  "44776f2e-9097-818b-ba74-ff2952225b16": {
+   "repo": "nobody",
+   "name": "노바디 — 존재하지 않는 남자",
+   "featured": false,
+   "live": "https://sigco3111.github.io/nobody/",
+   "type": "fork",
+   "desc": "그래픽카드가 코드로 그리는 존재하지 않는 남자. 볼을 잡아당기고 물을 끼얹고 8세에서 90세까지 늘려 보는 WebGPU 인터랙티브 아트 (원작: EddizEge/nobody)",
+   "category": "3D",
+   "date": "2026-12-31",
+   "screenshot": "https://github.com/sigco3111/nobody/raw/HEAD/docs/ages.jpg"
+  },
   "44676f2e-9097-81aa-9245-e7a9895e0de8": {
    "repo": "shelter-ko",
    "name": "쉘터 — 화성 콜로니 건설",
@@ -7367,5 +7378,5 @@
    "date": "2026-08-27"
   }
  },
- "_gate_hash": "b111caf58e325423f85ee5c0fe3d1388bdf116b4b9e6c5befaebc8322f702852"
+ "_gate_hash": "b5cb86753cdef4d50ca4216de7ca1bc095993d922393de48985e3057f40f5704"
 }
