@@ -1,7 +1,17 @@
 {
- "synced_at": "2026-12-31T09:01:32.736Z",
+ "synced_at": "2027-01-01T09:01:50.426Z",
  "source": "notion:3c976f2e-9097-815f-9601-c34e47d30334",
  "entries": {
+  "44776f2e-9097-81fe-9acd-cf3622cd8350": {
+   "repo": "live2d-demo",
+   "name": "라이브2D 관절 인형 데모",
+   "featured": false,
+   "live": "https://sigco3111.github.io/live2d-demo/",
+   "type": "original",
+   "desc": "전신 일러스트 한 장으로 만든 Live2D식 관절 인형 웹 캐릭터 데모. 인물 3명(시계탑의 태엽지기·붉은 머리 모험가·조선풍 검객), 표정 5종, 시선 추적, 말하는 입 스위치, 움직임 0~200%.",
+   "category": "기타",
+   "date": null
+  },
   "44776f2e-9097-818b-ba74-ff2952225b16": {
    "repo": "nobody",
    "name": "노바디 — 존재하지 않는 남자",
@@ -7378,5 +7388,5 @@
    "date": "2026-08-27"
   }
  },
- "_gate_hash": "b5cb86753cdef4d50ca4216de7ca1bc095993d922393de48985e3057f40f5704"
+ "_gate_hash": "3b798ea2140ef79e7db6d8a329626e422f7d4d8b6d8a7d8772874013319e3c3b"
 }
